@@ -1,0 +1,499 @@
+[
+    {
+        "id": "tech_001",
+        "name": "Python",
+        "category": "Technology",
+        "tags": [
+            "coding",
+            "backend",
+            "data science",
+            "scripting"
+        ]
+    },
+    {
+        "id": "tech_002",
+        "name": "JavaScript",
+        "category": "Technology",
+        "tags": [
+            "coding",
+            "frontend",
+            "backend",
+            "web"
+        ]
+    },
+    {
+        "id": "tech_003",
+        "name": "React.js",
+        "category": "Technology",
+        "tags": [
+            "frontend",
+            "framework",
+            "ui"
+        ]
+    },
+    {
+        "id": "tech_004",
+        "name": "Node.js",
+        "category": "Technology",
+        "tags": [
+            "backend",
+            "runtime",
+            "api"
+        ]
+    },
+    {
+        "id": "tech_005",
+        "name": "AWS",
+        "category": "Technology",
+        "tags": [
+            "cloud",
+            "infrastructure",
+            "devops"
+        ]
+    },
+    {
+        "id": "tech_006",
+        "name": "Docker",
+        "category": "Technology",
+        "tags": [
+            "devops",
+            "containerization"
+        ]
+    },
+    {
+        "id": "tech_007",
+        "name": "Kubernetes",
+        "category": "Technology",
+        "tags": [
+            "devops",
+            "orchestration"
+        ]
+    },
+    {
+        "id": "tech_008",
+        "name": "SQL",
+        "category": "Technology",
+        "tags": [
+            "database",
+            "data"
+        ]
+    },
+    {
+        "id": "tech_009",
+        "name": "NoSQL",
+        "category": "Technology",
+        "tags": [
+            "database",
+            "data"
+        ]
+    },
+    {
+        "id": "tech_010",
+        "name": "Machine Learning",
+        "category": "Technology",
+        "tags": [
+            "data science",
+            "ai"
+        ]
+    },
+    {
+        "id": "tech_011",
+        "name": "TensorFlow",
+        "category": "Technology",
+        "tags": [
+            "data science",
+            "ai",
+            "framework"
+        ]
+    },
+    {
+        "id": "tech_012",
+        "name": "PyTorch",
+        "category": "Technology",
+        "tags": [
+            "data science",
+            "ai",
+            "framework"
+        ]
+    },
+    {
+        "id": "tech_013",
+        "name": "Git",
+        "category": "Technology",
+        "tags": [
+            "version control",
+            "tools"
+        ]
+    },
+    {
+        "id": "tech_014",
+        "name": "CI/CD",
+        "category": "Technology",
+        "tags": [
+            "devops",
+            "automation"
+        ]
+    },
+    {
+        "id": "tech_015",
+        "name": "Cybersecurity",
+        "category": "Technology",
+        "tags": [
+            "security",
+            "network"
+        ]
+    },
+    {
+        "id": "tech_016",
+        "name": "Ethical Hacking",
+        "category": "Technology",
+        "tags": [
+            "security",
+            "penetration testing"
+        ]
+    },
+    {
+        "id": "tech_017",
+        "name": "Blockchain",
+        "category": "Technology",
+        "tags": [
+            "crypto",
+            "decentralized"
+        ]
+    },
+    {
+        "id": "tech_018",
+        "name": "Solidity",
+        "category": "Technology",
+        "tags": [
+            "crypto",
+            "contract"
+        ]
+    },
+    {
+        "id": "tech_019",
+        "name": "Rust",
+        "category": "Technology",
+        "tags": [
+            "coding",
+            "systems"
+        ]
+    },
+    {
+        "id": "tech_020",
+        "name": "Go (Golang)",
+        "category": "Technology",
+        "tags": [
+            "coding",
+            "systems",
+            "backend"
+        ]
+    },
+    {
+        "id": "tech_021",
+        "name": "GraphQL",
+        "category": "Technology",
+        "tags": [
+            "api",
+            "query"
+        ]
+    },
+    {
+        "id": "tech_022",
+        "name": "TypeScript",
+        "category": "Technology",
+        "tags": [
+            "coding",
+            "frontend",
+            "backend"
+        ]
+    },
+    {
+        "id": "tech_023",
+        "name": "Figma",
+        "category": "Technology",
+        "tags": [
+            "design",
+            "ui/ux"
+        ]
+    },
+    {
+        "id": "tech_024",
+        "name": "Prompt Engineering",
+        "category": "Technology",
+        "tags": [
+            "ai",
+            "generative"
+        ]
+    },
+    {
+        "id": "tech_025",
+        "name": "LLM Tuning",
+        "category": "Technology",
+        "tags": [
+            "ai",
+            "nlp"
+        ]
+    },
+    {
+        "id": "fin_001",
+        "name": "Financial Modeling",
+        "category": "Financial Services",
+        "tags": [
+            "analysis",
+            "excel"
+        ]
+    },
+    {
+        "id": "fin_002",
+        "name": "Risk Management",
+        "category": "Financial Services",
+        "tags": [
+            "compliance",
+            "strategy"
+        ]
+    },
+    {
+        "id": "fin_003",
+        "name": "Accounting",
+        "category": "Financial Services",
+        "tags": [
+            "audit",
+            "tax"
+        ]
+    },
+    {
+        "id": "fin_004",
+        "name": "Investment Analysis",
+        "category": "Financial Services",
+        "tags": [
+            "stocks",
+            "portfolio"
+        ]
+    },
+    {
+        "id": "fin_005",
+        "name": "FinTech",
+        "category": "Financial Services",
+        "tags": [
+            "technology",
+            "banking"
+        ]
+    },
+    {
+        "id": "fin_006",
+        "name": "Regulatory Compliance",
+        "category": "Financial Services",
+        "tags": [
+            "legal",
+            "rules"
+        ]
+    },
+    {
+        "id": "fin_007",
+        "name": "Algorithmic Trading",
+        "category": "Financial Services",
+        "tags": [
+            "quant",
+            "coding"
+        ]
+    },
+    {
+        "id": "hlth_001",
+        "name": "Clinical Research",
+        "category": "Healthcare",
+        "tags": [
+            "trials",
+            "data"
+        ]
+    },
+    {
+        "id": "hlth_002",
+        "name": "Bioinformatics",
+        "category": "Healthcare",
+        "tags": [
+            "biology",
+            "data"
+        ]
+    },
+    {
+        "id": "hlth_003",
+        "name": "Telehealth",
+        "category": "Healthcare",
+        "tags": [
+            "remote",
+            "digital"
+        ]
+    },
+    {
+        "id": "hlth_004",
+        "name": "Medical Imaging",
+        "category": "Healthcare",
+        "tags": [
+            "diagnostics",
+            "tech"
+        ]
+    },
+    {
+        "id": "mfg_001",
+        "name": "Supply Chain Management",
+        "category": "Manufacturing",
+        "tags": [
+            "logistics",
+            "operations"
+        ]
+    },
+    {
+        "id": "mfg_002",
+        "name": "Six Sigma",
+        "category": "Manufacturing",
+        "tags": [
+            "quality",
+            "process"
+        ]
+    },
+    {
+        "id": "mfg_003",
+        "name": "Lean Manufacturing",
+        "category": "Manufacturing",
+        "tags": [
+            "efficiency",
+            "process"
+        ]
+    },
+    {
+        "id": "mfg_004",
+        "name": "CAD",
+        "category": "Manufacturing",
+        "tags": [
+            "design",
+            "engineering"
+        ]
+    },
+    {
+        "id": "mfg_005",
+        "name": "Robotics",
+        "category": "Manufacturing",
+        "tags": [
+            "automation",
+            "engineering"
+        ]
+    },
+    {
+        "id": "biz_001",
+        "name": "Project Management",
+        "category": "Business",
+        "tags": [
+            "leadership",
+            "organization"
+        ]
+    },
+    {
+        "id": "biz_002",
+        "name": "Agile Methodologies",
+        "category": "Business",
+        "tags": [
+            "process",
+            "scrum"
+        ]
+    },
+    {
+        "id": "biz_003",
+        "name": "Strategic Planning",
+        "category": "Business",
+        "tags": [
+            "leadership",
+            "vision"
+        ]
+    },
+    {
+        "id": "biz_004",
+        "name": "Public Speaking",
+        "category": "Business",
+        "tags": [
+            "communication",
+            "soft skill"
+        ]
+    },
+    {
+        "id": "biz_005",
+        "name": "Negotiation",
+        "category": "Business",
+        "tags": [
+            "communication",
+            "soft skill"
+        ]
+    },
+    {
+        "id": "biz_006",
+        "name": "Digital Marketing",
+        "category": "Business",
+        "tags": [
+            "marketing",
+            "social media"
+        ]
+    },
+    {
+        "id": "biz_007",
+        "name": "SEO",
+        "category": "Business",
+        "tags": [
+            "marketing",
+            "web"
+        ]
+    },
+    {
+        "id": "biz_008",
+        "name": "Content Strategy",
+        "category": "Business",
+        "tags": [
+            "marketing",
+            "writing"
+        ]
+    },
+    {
+        "id": "crtv_001",
+        "name": "Graphic Design",
+        "category": "Creative",
+        "tags": [
+            "visual",
+            "art"
+        ]
+    },
+    {
+        "id": "crtv_002",
+        "name": "Video Editing",
+        "category": "Creative",
+        "tags": [
+            "media",
+            "production"
+        ]
+    },
+    {
+        "id": "crtv_003",
+        "name": "UX Writing",
+        "category": "Creative",
+        "tags": [
+            "design",
+            "content"
+        ]
+    },
+    {
+        "id": "edu_001",
+        "name": "Curriculum Design",
+        "category": "Education",
+        "tags": [
+            "teaching",
+            "planning"
+        ]
+    },
+    {
+        "id": "edu_002",
+        "name": "Instructional Design",
+        "category": "Education",
+        "tags": [
+            "tech",
+            "teaching"
+        ]
+    }
+]

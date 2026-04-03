@@ -1,0 +1,4127 @@
+[
+  {
+    "input": {
+      "industry": "Technology",
+      "specialization": "AI/ML Engineer"
+    },
+    "outlook": "Positive",
+    "growth": "14.5%",
+    "demandLevel": "High",
+    "topSkills": [
+      "Python",
+      "JavaScript",
+      "React.js",
+      "Node.js",
+      "AWS",
+      "Docker"
+    ],
+    "trends": [
+      "AI Agent Ecosystems",
+      "Post-Quantum Cryptography",
+      "Green Computing",
+      "Edge AI"
+    ],
+    "salaryData": [
+      {
+        "role": "AI/ML Engineer",
+        "min": 140000,
+        "median": 160000,
+        "max": 310000
+      },
+      {
+        "role": "Cybersecurity Analyst",
+        "min": 108000,
+        "median": 125000,
+        "max": 210000
+      },
+      {
+        "role": "Full-Stack Developer",
+        "min": 112000,
+        "median": 128000,
+        "max": 220000
+      },
+      {
+        "role": "Cloud Engineer",
+        "min": 124000,
+        "median": 142000,
+        "max": 245000
+      },
+      {
+        "role": "DevOps Engineer",
+        "min": 118400,
+        "median": 138000,
+        "max": 230000
+      },
+      {
+        "role": "Data Scientist",
+        "min": 129600,
+        "median": 155000,
+        "max": 275000
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "name": "JavaScript",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Cybersecurity",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Content Strategy",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Strategic Planning",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "GraphQL",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Prompt Engineering",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Figma",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Rust",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-01-05T16:16:16.675Z"
+  },
+  {
+    "input": {
+      "industry": "Manufacturing & Industrial",
+      "specialization": "Product Design"
+    },
+    "outlook": "Neutral",
+    "growth": "3.5%",
+    "demandLevel": "Medium",
+    "topSkills": [],
+    "trends": [
+      "Industry 5.0",
+      "Digital Twins",
+      "Sustainable Manufacturing"
+    ],
+    "salaryData": [
+      {
+        "role": "Industrial Automation",
+        "min": 92000,
+        "median": 105000,
+        "max": 165000
+      },
+      {
+        "role": "Supply Chain Management",
+        "min": 88000,
+        "median": 98000,
+        "max": 175000
+      },
+      {
+        "role": "Quality Engineering",
+        "min": 76000,
+        "median": 88000,
+        "max": 140000
+      },
+      {
+        "role": "Robotics Engineering",
+        "min": 104000,
+        "median": 120000,
+        "max": 190000
+      },
+      {
+        "role": "Lean Manufacturing",
+        "min": 84000,
+        "median": 95000,
+        "max": 155000
+      },
+      {
+        "role": "Product Design",
+        "min": 80000,
+        "median": 92000,
+        "max": 160000
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "name": "Node.js",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Docker",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Negotiation",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Rust",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "UX Writing",
+        "category": "Creative",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Content Strategy",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "TypeScript",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Python",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-01-05T16:18:01.879Z"
+  },
+  {
+    "input": {
+      "industry": "Technology",
+      "specialization": "Full-Stack Developer"
+    },
+    "outlook": "Positive",
+    "growth": "14.5%",
+    "demandLevel": "High",
+    "topSkills": [
+      "Python",
+      "JavaScript",
+      "React.js",
+      "Node.js",
+      "AWS",
+      "Docker"
+    ],
+    "trends": [
+      "AI Agent Ecosystems",
+      "Post-Quantum Cryptography",
+      "Green Computing",
+      "Edge AI"
+    ],
+    "salaryData": [
+      {
+        "role": "AI/ML Engineer",
+        "min": 140000,
+        "median": 160000,
+        "max": 310000
+      },
+      {
+        "role": "Cybersecurity Analyst",
+        "min": 108000,
+        "median": 125000,
+        "max": 210000
+      },
+      {
+        "role": "Full-Stack Developer",
+        "min": 112000,
+        "median": 128000,
+        "max": 220000
+      },
+      {
+        "role": "Cloud Engineer",
+        "min": 124000,
+        "median": 142000,
+        "max": 245000
+      },
+      {
+        "role": "DevOps Engineer",
+        "min": 118400,
+        "median": 138000,
+        "max": 230000
+      },
+      {
+        "role": "Data Scientist",
+        "min": 129600,
+        "median": 155000,
+        "max": 275000
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "name": "LLM Tuning",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Agile Methodologies",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Digital Marketing",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Node.js",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Public Speaking",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "CI/CD",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Project Management",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Solidity",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-01-05T16:20:43.933Z"
+  },
+  {
+    "input": {
+      "industry": "Telecommunications & Logistics",
+      "specialization": "Telecom Cybersecurity"
+    },
+    "outlook": "Positive",
+    "growth": "7.2%",
+    "demandLevel": "High",
+    "topSkills": [],
+    "trends": [
+      "6G Research",
+      "Autonomous Logistics",
+      "Space-Based Internet"
+    ],
+    "salaryData": [
+      {
+        "role": "Network Engineering",
+        "min": 92000,
+        "median": 105000,
+        "max": 165000
+      },
+      {
+        "role": "5G/6G Development",
+        "min": 112000,
+        "median": 130000,
+        "max": 210000
+      },
+      {
+        "role": "Supply Chain Optimization",
+        "min": 96000,
+        "median": 110000,
+        "max": 175000
+      },
+      {
+        "role": "Logistics Analytics",
+        "min": 84000,
+        "median": 95000,
+        "max": 150000
+      },
+      {
+        "role": "Telecom Cybersecurity",
+        "min": 108000,
+        "median": 125000,
+        "max": 200000
+      },
+      {
+        "role": "IoT Integration",
+        "min": 100000,
+        "median": 115000,
+        "max": 185000
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "name": "Ethical Hacking",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Public Speaking",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Git",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Negotiation",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "PyTorch",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "SQL",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Solidity",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "AWS",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-01-05T16:21:08.941Z"
+  },
+  {
+    "input": {
+      "industry": "Energy & Utilities",
+      "specialization": "Sustainable Energy Systems"
+    },
+    "outlook": "Positive",
+    "growth": "8.1%",
+    "demandLevel": "High",
+    "topSkills": [],
+    "trends": [
+      "Grid Modernization",
+      "Hydrogen Economy",
+      "Carbon Capture"
+    ],
+    "salaryData": [
+      {
+        "role": "Renewable Energy Engineering",
+        "min": 94400,
+        "median": 108000,
+        "max": 175000
+      },
+      {
+        "role": "Energy Trading",
+        "min": 116000,
+        "median": 125000,
+        "max": 250000
+      },
+      {
+        "role": "Grid Management",
+        "min": 92000,
+        "median": 105000,
+        "max": 165000
+      },
+      {
+        "role": "Sustainable Energy Systems",
+        "min": 89600,
+        "median": 102000,
+        "max": 170000
+      },
+      {
+        "role": "Oil & Gas Operations",
+        "min": 108000,
+        "median": 120000,
+        "max": 210000
+      },
+      {
+        "role": "Nuclear Engineering",
+        "min": 112000,
+        "median": 130000,
+        "max": 195000
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "name": "PyTorch",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "AWS",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "React.js",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "SQL",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Rust",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "TensorFlow",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "LLM Tuning",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Machine Learning",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-01-05T16:34:55.652Z"
+  },
+  {
+    "input": {
+      "industry": "Manufacturing & Industrial",
+      "specialization": "Industrial Automation"
+    },
+    "outlook": "Neutral",
+    "growth": "3.5%",
+    "demandLevel": "Medium",
+    "topSkills": [],
+    "trends": [
+      "Industry 5.0",
+      "Digital Twins",
+      "Sustainable Manufacturing"
+    ],
+    "salaryData": [
+      {
+        "role": "Industrial Automation",
+        "min": 92000,
+        "median": 105000,
+        "max": 165000
+      },
+      {
+        "role": "Supply Chain Management",
+        "min": 88000,
+        "median": 98000,
+        "max": 175000
+      },
+      {
+        "role": "Quality Engineering",
+        "min": 76000,
+        "median": 88000,
+        "max": 140000
+      },
+      {
+        "role": "Robotics Engineering",
+        "min": 104000,
+        "median": 120000,
+        "max": 190000
+      },
+      {
+        "role": "Lean Manufacturing",
+        "min": 84000,
+        "median": 95000,
+        "max": 155000
+      },
+      {
+        "role": "Product Design",
+        "min": 80000,
+        "median": 92000,
+        "max": 160000
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "name": "SQL",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Ethical Hacking",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "React.js",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Machine Learning",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Rust",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "GraphQL",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Python",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "TensorFlow",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-01-05T16:35:47.689Z"
+  },
+  {
+    "input": {
+      "industry": "Technology",
+      "specialization": "AI"
+    },
+    "outlook": "Positive",
+    "growth": "14.5%",
+    "demandLevel": "High",
+    "topSkills": [
+      "Python",
+      "JavaScript",
+      "React.js",
+      "Node.js",
+      "AWS",
+      "Docker"
+    ],
+    "trends": [
+      "AI Agent Ecosystems",
+      "Post-Quantum Cryptography",
+      "Green Computing",
+      "Edge AI"
+    ],
+    "salaryData": [
+      {
+        "role": "AI/ML Engineer",
+        "min": 140000,
+        "median": 160000,
+        "max": 310000
+      },
+      {
+        "role": "Cybersecurity Analyst",
+        "min": 108000,
+        "median": 125000,
+        "max": 210000
+      },
+      {
+        "role": "Full-Stack Developer",
+        "min": 112000,
+        "median": 128000,
+        "max": 220000
+      },
+      {
+        "role": "Cloud Engineer",
+        "min": 124000,
+        "median": 142000,
+        "max": 245000
+      },
+      {
+        "role": "DevOps Engineer",
+        "min": 118400,
+        "median": 138000,
+        "max": 230000
+      },
+      {
+        "role": "Data Scientist",
+        "min": 129600,
+        "median": 155000,
+        "max": 275000
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "name": "Content Strategy",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "React.js",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "AWS",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Cybersecurity",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Blockchain",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "SQL",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "LLM Tuning",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Project Management",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-01-05T16:42:29.754Z"
+  },
+  {
+    "input": {
+      "industry": "Retail & Consumer",
+      "specialization": "Merchandising"
+    },
+    "outlook": "Positive",
+    "growth": "5.2%",
+    "demandLevel": "Medium",
+    "topSkills": [],
+    "trends": [
+      "Hyper-Personalization",
+      "Phygital Retail",
+      "Social Commerce"
+    ],
+    "salaryData": [
+      {
+        "role": "E-commerce Management",
+        "min": 84000,
+        "median": 95000,
+        "max": 180000
+      },
+      {
+        "role": "Supply Chain Logistics",
+        "min": 73600,
+        "median": 85000,
+        "max": 145000
+      },
+      {
+        "role": "Digital Marketing",
+        "min": 78400,
+        "median": 88000,
+        "max": 160000
+      },
+      {
+        "role": "Merchandising",
+        "min": 68000,
+        "median": 75000,
+        "max": 130000
+      },
+      {
+        "role": "Customer Experience Design",
+        "min": 88000,
+        "median": 100000,
+        "max": 170000
+      },
+      {
+        "role": "Retail Analytics",
+        "min": 81600,
+        "median": 92000,
+        "max": 150000
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "name": "TypeScript",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Python",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Negotiation",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Project Management",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "JavaScript",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Strategic Planning",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "LLM Tuning",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Git",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-01-05T16:44:49.550Z"
+  },
+  {
+    "input": {
+      "industry": "Technology",
+      "specialization": "AI/ML Engineer"
+    },
+    "outlook": "Positive",
+    "growth": "14.5%",
+    "demandLevel": "High",
+    "topSkills": [
+      "Python",
+      "JavaScript",
+      "React.js",
+      "Node.js",
+      "AWS",
+      "Docker"
+    ],
+    "trends": [
+      "AI Agent Ecosystems",
+      "Post-Quantum Cryptography",
+      "Green Computing",
+      "Edge AI"
+    ],
+    "salaryData": [
+      {
+        "role": "AI/ML Engineer",
+        "min": 140000,
+        "median": 160000,
+        "max": 310000
+      },
+      {
+        "role": "Cybersecurity Analyst",
+        "min": 108000,
+        "median": 125000,
+        "max": 210000
+      },
+      {
+        "role": "Full-Stack Developer",
+        "min": 112000,
+        "median": 128000,
+        "max": 220000
+      },
+      {
+        "role": "Cloud Engineer",
+        "min": 124000,
+        "median": 142000,
+        "max": 245000
+      },
+      {
+        "role": "DevOps Engineer",
+        "min": 118400,
+        "median": 138000,
+        "max": 230000
+      },
+      {
+        "role": "Data Scientist",
+        "min": 129600,
+        "median": 155000,
+        "max": 275000
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "name": "Kubernetes",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "LLM Tuning",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Content Strategy",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Negotiation",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Rust",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Prompt Engineering",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Node.js",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Cybersecurity",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-01-05T16:53:54.978Z"
+  },
+  {
+    "input": {
+      "industry": "Technology",
+      "specialization": "UI Designer"
+    },
+    "outlook": "Positive",
+    "growth": "14.5%",
+    "demandLevel": "High",
+    "topSkills": [
+      "Python",
+      "JavaScript",
+      "React.js",
+      "Node.js",
+      "AWS",
+      "Docker"
+    ],
+    "trends": [
+      "AI Agent Ecosystems",
+      "Post-Quantum Cryptography",
+      "Green Computing",
+      "Edge AI"
+    ],
+    "salaryData": [
+      {
+        "role": "AI/ML Engineer",
+        "min": 140000,
+        "median": 160000,
+        "max": 310000
+      },
+      {
+        "role": "Cybersecurity Analyst",
+        "min": 108000,
+        "median": 125000,
+        "max": 210000
+      },
+      {
+        "role": "Full-Stack Developer",
+        "min": 112000,
+        "median": 128000,
+        "max": 220000
+      },
+      {
+        "role": "Cloud Engineer",
+        "min": 124000,
+        "median": 142000,
+        "max": 245000
+      },
+      {
+        "role": "DevOps Engineer",
+        "min": 118400,
+        "median": 138000,
+        "max": 230000
+      },
+      {
+        "role": "Data Scientist",
+        "min": 129600,
+        "median": 155000,
+        "max": 275000
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "name": "CI/CD",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Node.js",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Strategic Planning",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "SQL",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "SEO",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Public Speaking",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "TensorFlow",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Rust",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-01-05T16:59:53.547Z"
+  },
+  {
+    "input": {
+      "industry": "Energy & Utilities",
+      "specialization": "Oil & Gas Operations"
+    },
+    "outlook": "Positive",
+    "growth": "8.1%",
+    "demandLevel": "High",
+    "topSkills": [],
+    "trends": [
+      "Grid Modernization",
+      "Hydrogen Economy",
+      "Carbon Capture"
+    ],
+    "salaryData": [
+      {
+        "role": "Renewable Energy Engineering",
+        "min": 94400,
+        "median": 108000,
+        "max": 175000
+      },
+      {
+        "role": "Energy Trading",
+        "min": 116000,
+        "median": 125000,
+        "max": 250000
+      },
+      {
+        "role": "Grid Management",
+        "min": 92000,
+        "median": 105000,
+        "max": 165000
+      },
+      {
+        "role": "Sustainable Energy Systems",
+        "min": 89600,
+        "median": 102000,
+        "max": 170000
+      },
+      {
+        "role": "Oil & Gas Operations",
+        "min": 108000,
+        "median": 120000,
+        "max": 210000
+      },
+      {
+        "role": "Nuclear Engineering",
+        "min": 112000,
+        "median": 130000,
+        "max": 195000
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "name": "Kubernetes",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Project Management",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "LLM Tuning",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Figma",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Blockchain",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "NoSQL",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "CI/CD",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "PyTorch",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-01-05T17:04:15.793Z"
+  },
+  {
+    "input": {
+      "industry": "Healthcare Life Sciences",
+      "specialization": "Clinical Research"
+    },
+    "outlook": "Positive",
+    "growth": "9.8%",
+    "demandLevel": "High",
+    "topSkills": [],
+    "trends": [
+      "Personalized Medicine",
+      "Telehealth 2.0",
+      "AI Drug Discovery"
+    ],
+    "salaryData": [
+      {
+        "role": "Biomedical Engineering",
+        "min": 88000,
+        "median": 100000,
+        "max": 160000
+      },
+      {
+        "role": "Clinical Research",
+        "min": 76000,
+        "median": 85000,
+        "max": 140000
+      },
+      {
+        "role": "Medical Lab Tech",
+        "min": 60000,
+        "median": 68000,
+        "max": 105000
+      },
+      {
+        "role": "Dietetics/Nutrition",
+        "min": 62400,
+        "median": 72000,
+        "max": 110000
+      },
+      {
+        "role": "Biotechnology",
+        "min": 92000,
+        "median": 105000,
+        "max": 180000
+      },
+      {
+        "role": "Public Health",
+        "min": 72000,
+        "median": 82000,
+        "max": 145000
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "name": "Strategic Planning",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "PyTorch",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Python",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "LLM Tuning",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Figma",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Node.js",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Machine Learning",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "SQL",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-01-05T17:05:31.598Z"
+  },
+  {
+    "input": {
+      "industry": "Professional Services",
+      "specialization": "Digital Transformation"
+    },
+    "outlook": "Positive",
+    "growth": "6.5%",
+    "demandLevel": "Medium",
+    "topSkills": [],
+    "trends": [
+      "AI Governance",
+      "Remote Work Strategy",
+      "ESG Consulting"
+    ],
+    "salaryData": [
+      {
+        "role": "Management Consulting",
+        "min": 128000,
+        "median": 145000,
+        "max": 280000
+      },
+      {
+        "role": "IT Consulting",
+        "min": 108000,
+        "median": 125000,
+        "max": 210000
+      },
+      {
+        "role": "HR Consulting",
+        "min": 84000,
+        "median": 95000,
+        "max": 165000
+      },
+      {
+        "role": "Legal Services",
+        "min": 124000,
+        "median": 135000,
+        "max": 350000
+      },
+      {
+        "role": "Accounting/Audit",
+        "min": 80000,
+        "median": 90000,
+        "max": 180000
+      },
+      {
+        "role": "Marketing Strategy",
+        "min": 96000,
+        "median": 105000,
+        "max": 200000
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "name": "Python",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Blockchain",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Machine Learning",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "SEO",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Git",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "GraphQL",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Node.js",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Content Strategy",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-01-05T17:05:54.474Z"
+  },
+  {
+    "input": {
+      "industry": "Professional Services",
+      "specialization": "Sustainability Consulting"
+    },
+    "outlook": "Positive",
+    "growth": "6.5%",
+    "demandLevel": "Medium",
+    "topSkills": [],
+    "trends": [
+      "AI Governance",
+      "Remote Work Strategy",
+      "ESG Consulting"
+    ],
+    "salaryData": [
+      {
+        "role": "Management Consulting",
+        "min": 128000,
+        "median": 145000,
+        "max": 280000
+      },
+      {
+        "role": "IT Consulting",
+        "min": 108000,
+        "median": 125000,
+        "max": 210000
+      },
+      {
+        "role": "HR Consulting",
+        "min": 84000,
+        "median": 95000,
+        "max": 165000
+      },
+      {
+        "role": "Legal Services",
+        "min": 124000,
+        "median": 135000,
+        "max": 350000
+      },
+      {
+        "role": "Accounting/Audit",
+        "min": 80000,
+        "median": 90000,
+        "max": 180000
+      },
+      {
+        "role": "Marketing Strategy",
+        "min": 96000,
+        "median": 105000,
+        "max": 200000
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "name": "Machine Learning",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Digital Marketing",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "CI/CD",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "React.js",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Go (Golang)",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "TensorFlow",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "LLM Tuning",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Cybersecurity",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-01-05T17:06:22.435Z"
+  },
+  {
+    "input": {
+      "industry": "Financial Services",
+      "specialization": "Corporate Finance"
+    },
+    "outlook": "Neutral",
+    "growth": "4.8%",
+    "demandLevel": "Medium",
+    "topSkills": [
+      "Financial Modeling",
+      "Risk Management",
+      "Accounting",
+      "Investment Analysis",
+      "FinTech",
+      "Regulatory Compliance"
+    ],
+    "trends": [
+      "DeFi Regulation",
+      "AI in Risk Assessment",
+      "CBDC Rollouts"
+    ],
+    "salaryData": [
+      {
+        "role": "Investment Banking",
+        "min": 152000,
+        "median": 170000,
+        "max": 450000
+      },
+      {
+        "role": "FinTech Development",
+        "min": 124000,
+        "median": 145000,
+        "max": 260000
+      },
+      {
+        "role": "Financial Analysis",
+        "min": 84000,
+        "median": 95000,
+        "max": 160000
+      },
+      {
+        "role": "Risk Management",
+        "min": 100000,
+        "median": 115000,
+        "max": 195000
+      },
+      {
+        "role": "Compliance Officer",
+        "min": 88000,
+        "median": 98000,
+        "max": 175000
+      },
+      {
+        "role": "Wealth Management",
+        "min": 96000,
+        "median": 105000,
+        "max": 280000
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "name": "Agile Methodologies",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "CI/CD",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "LLM Tuning",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Python",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "TypeScript",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Cybersecurity",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Algorithmic Trading",
+        "category": "Financial Services",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "GraphQL",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-01-05T19:39:26.045Z"
+  },
+  {
+    "input": {
+      "industry": "Financial Services",
+      "specialization": "Corporate Finance"
+    },
+    "outlook": "Neutral",
+    "growth": "4.8%",
+    "demandLevel": "Medium",
+    "topSkills": [
+      "Financial Modeling",
+      "Risk Management",
+      "Accounting",
+      "Investment Analysis",
+      "FinTech",
+      "Regulatory Compliance"
+    ],
+    "trends": [
+      "DeFi Regulation",
+      "AI in Risk Assessment",
+      "CBDC Rollouts"
+    ],
+    "salaryData": [
+      {
+        "role": "Investment Banking",
+        "min": 152000,
+        "median": 170000,
+        "max": 450000
+      },
+      {
+        "role": "FinTech Development",
+        "min": 124000,
+        "median": 145000,
+        "max": 260000
+      },
+      {
+        "role": "Financial Analysis",
+        "min": 84000,
+        "median": 95000,
+        "max": 160000
+      },
+      {
+        "role": "Risk Management",
+        "min": 100000,
+        "median": 115000,
+        "max": 195000
+      },
+      {
+        "role": "Compliance Officer",
+        "min": 88000,
+        "median": 98000,
+        "max": 175000
+      },
+      {
+        "role": "Wealth Management",
+        "min": 96000,
+        "median": 105000,
+        "max": 280000
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "name": "Prompt Engineering",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Node.js",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "SEO",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Digital Marketing",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Algorithmic Trading",
+        "category": "Financial Services",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "TypeScript",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Python",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Regulatory Compliance",
+        "category": "Financial Services",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-01-05T19:40:25.068Z"
+  },
+  {
+    "input": {
+      "industry": "Technology",
+      "specialization": "Cloud Engineer"
+    },
+    "outlook": "Positive",
+    "growth": "14.5%",
+    "demandLevel": "High",
+    "topSkills": [
+      "Python",
+      "JavaScript",
+      "React.js",
+      "Node.js",
+      "AWS",
+      "Docker"
+    ],
+    "trends": [
+      "AI Agent Ecosystems",
+      "Post-Quantum Cryptography",
+      "Green Computing",
+      "Edge AI"
+    ],
+    "salaryData": [
+      {
+        "role": "AI/ML Engineer",
+        "min": 140000,
+        "median": 160000,
+        "max": 310000
+      },
+      {
+        "role": "Cybersecurity Analyst",
+        "min": 108000,
+        "median": 125000,
+        "max": 210000
+      },
+      {
+        "role": "Full-Stack Developer",
+        "min": 112000,
+        "median": 128000,
+        "max": 220000
+      },
+      {
+        "role": "Cloud Engineer",
+        "min": 124000,
+        "median": 142000,
+        "max": 245000
+      },
+      {
+        "role": "DevOps Engineer",
+        "min": 118400,
+        "median": 138000,
+        "max": 230000
+      },
+      {
+        "role": "Data Scientist",
+        "min": 129600,
+        "median": 155000,
+        "max": 275000
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "name": "Machine Learning",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "GraphQL",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Blockchain",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Project Management",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Prompt Engineering",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Ethical Hacking",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "SEO",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Public Speaking",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-01-05T19:40:48.451Z"
+  },
+  {
+    "input": {
+      "industry": "Technology",
+      "specialization": "AI/ML Engineer"
+    },
+    "outlook": "Positive",
+    "growth": "14.5%",
+    "demandLevel": "High",
+    "topSkills": [
+      "Python",
+      "JavaScript",
+      "React.js",
+      "Node.js",
+      "AWS",
+      "Docker"
+    ],
+    "trends": [
+      "AI Agent Ecosystems",
+      "Post-Quantum Cryptography",
+      "Green Computing",
+      "Edge AI"
+    ],
+    "salaryData": [
+      {
+        "role": "AI/ML Engineer",
+        "min": 140000,
+        "median": 160000,
+        "max": 310000
+      },
+      {
+        "role": "Cybersecurity Analyst",
+        "min": 108000,
+        "median": 125000,
+        "max": 210000
+      },
+      {
+        "role": "Full-Stack Developer",
+        "min": 112000,
+        "median": 128000,
+        "max": 220000
+      },
+      {
+        "role": "Cloud Engineer",
+        "min": 124000,
+        "median": 142000,
+        "max": 245000
+      },
+      {
+        "role": "DevOps Engineer",
+        "min": 118400,
+        "median": 138000,
+        "max": 230000
+      },
+      {
+        "role": "Data Scientist",
+        "min": 129600,
+        "median": 155000,
+        "max": 275000
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "name": "Machine Learning",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "NoSQL",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Figma",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Node.js",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Content Strategy",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Digital Marketing",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "JavaScript",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Public Speaking",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-01-05T19:41:56.239Z"
+  },
+  {
+    "input": {
+      "industry": "Energy & Utilities",
+      "specialization": "Sustainable Energy Systems"
+    },
+    "outlook": "Positive",
+    "growth": "8.1%",
+    "demandLevel": "High",
+    "topSkills": [],
+    "trends": [
+      "Grid Modernization",
+      "Hydrogen Economy",
+      "Carbon Capture"
+    ],
+    "salaryData": [
+      {
+        "role": "Renewable Energy Engineering",
+        "min": 94400,
+        "median": 108000,
+        "max": 175000
+      },
+      {
+        "role": "Energy Trading",
+        "min": 116000,
+        "median": 125000,
+        "max": 250000
+      },
+      {
+        "role": "Grid Management",
+        "min": 92000,
+        "median": 105000,
+        "max": 165000
+      },
+      {
+        "role": "Sustainable Energy Systems",
+        "min": 89600,
+        "median": 102000,
+        "max": 170000
+      },
+      {
+        "role": "Oil & Gas Operations",
+        "min": 108000,
+        "median": 120000,
+        "max": 210000
+      },
+      {
+        "role": "Nuclear Engineering",
+        "min": 112000,
+        "median": 130000,
+        "max": 195000
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "name": "Project Management",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "React.js",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "JavaScript",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Kubernetes",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "LLM Tuning",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Rust",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "AWS",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Prompt Engineering",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-01-05T19:42:27.199Z"
+  },
+  {
+    "input": {
+      "industry": "Energy & Utilities",
+      "specialization": "Oil & Gas Operations"
+    },
+    "outlook": "Positive",
+    "growth": "8.1%",
+    "demandLevel": "High",
+    "topSkills": [],
+    "trends": [
+      "Grid Modernization",
+      "Hydrogen Economy",
+      "Carbon Capture"
+    ],
+    "salaryData": [
+      {
+        "role": "Renewable Energy Engineering",
+        "min": 94400,
+        "median": 108000,
+        "max": 175000
+      },
+      {
+        "role": "Energy Trading",
+        "min": 116000,
+        "median": 125000,
+        "max": 250000
+      },
+      {
+        "role": "Grid Management",
+        "min": 92000,
+        "median": 105000,
+        "max": 165000
+      },
+      {
+        "role": "Sustainable Energy Systems",
+        "min": 89600,
+        "median": 102000,
+        "max": 170000
+      },
+      {
+        "role": "Oil & Gas Operations",
+        "min": 108000,
+        "median": 120000,
+        "max": 210000
+      },
+      {
+        "role": "Nuclear Engineering",
+        "min": 112000,
+        "median": 130000,
+        "max": 195000
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "name": "PyTorch",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "NoSQL",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "CI/CD",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Digital Marketing",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Go (Golang)",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "GraphQL",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Figma",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Solidity",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-01-21T18:54:47.605Z"
+  },
+  {
+    "input": {
+      "industry": "Energy & Utilities",
+      "specialization": "Oil & Gas Operations"
+    },
+    "outlook": "Positive",
+    "growth": "8.1%",
+    "demandLevel": "High",
+    "topSkills": [],
+    "trends": [
+      "Grid Modernization",
+      "Hydrogen Economy",
+      "Carbon Capture"
+    ],
+    "salaryData": [
+      {
+        "role": "Renewable Energy Engineering",
+        "min": 94400,
+        "median": 108000,
+        "max": 175000
+      },
+      {
+        "role": "Energy Trading",
+        "min": 116000,
+        "median": 125000,
+        "max": 250000
+      },
+      {
+        "role": "Grid Management",
+        "min": 92000,
+        "median": 105000,
+        "max": 165000
+      },
+      {
+        "role": "Sustainable Energy Systems",
+        "min": 89600,
+        "median": 102000,
+        "max": 170000
+      },
+      {
+        "role": "Oil & Gas Operations",
+        "min": 108000,
+        "median": 120000,
+        "max": 210000
+      },
+      {
+        "role": "Nuclear Engineering",
+        "min": 112000,
+        "median": 130000,
+        "max": 195000
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "name": "Supply Chain Management",
+        "category": "Manufacturing",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "React.js",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "AWS",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Figma",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "SEO",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "PyTorch",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Ethical Hacking",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Rust",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-01-21T18:56:03.284Z"
+  },
+  {
+    "input": {
+      "industry": "Technology",
+      "specialization": "AI/ML Engineer"
+    },
+    "outlook": "Positive",
+    "growth": "14.5%",
+    "demandLevel": "High",
+    "topSkills": [
+      "Python",
+      "JavaScript",
+      "React.js",
+      "Node.js",
+      "AWS",
+      "Docker"
+    ],
+    "trends": [
+      "AI Agent Ecosystems",
+      "Post-Quantum Cryptography",
+      "Green Computing",
+      "Edge AI"
+    ],
+    "salaryData": [
+      {
+        "role": "AI/ML Engineer",
+        "min": 140000,
+        "median": 160000,
+        "max": 310000
+      },
+      {
+        "role": "Cybersecurity Analyst",
+        "min": 108000,
+        "median": 125000,
+        "max": 210000
+      },
+      {
+        "role": "Full-Stack Developer",
+        "min": 112000,
+        "median": 128000,
+        "max": 220000
+      },
+      {
+        "role": "Cloud Engineer",
+        "min": 124000,
+        "median": 142000,
+        "max": 245000
+      },
+      {
+        "role": "DevOps Engineer",
+        "min": 118400,
+        "median": 138000,
+        "max": 230000
+      },
+      {
+        "role": "Data Scientist",
+        "min": 129600,
+        "median": 155000,
+        "max": 275000
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "name": "LLM Tuning",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Kubernetes",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Git",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "React.js",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Solidity",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Go (Golang)",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "GraphQL",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "NoSQL",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-01-21T18:56:39.772Z"
+  },
+  {
+    "input": {
+      "industry": "Technology",
+      "specialization": "Software Development"
+    },
+    "outlook": "Positive",
+    "growth": "14.5%",
+    "demandLevel": "High",
+    "topSkills": [
+      "Python",
+      "JavaScript",
+      "React.js",
+      "Node.js",
+      "AWS",
+      "Docker"
+    ],
+    "trends": [
+      "AI Agent Ecosystems",
+      "Post-Quantum Cryptography",
+      "Green Computing",
+      "Edge AI"
+    ],
+    "salaryData": [
+      {
+        "role": "AI/ML Engineer",
+        "min": 140000,
+        "median": 160000,
+        "max": 310000
+      },
+      {
+        "role": "Cybersecurity Analyst",
+        "min": 108000,
+        "median": 125000,
+        "max": 210000
+      },
+      {
+        "role": "Full-Stack Developer",
+        "min": 112000,
+        "median": 128000,
+        "max": 220000
+      },
+      {
+        "role": "Cloud Engineer",
+        "min": 124000,
+        "median": 142000,
+        "max": 245000
+      },
+      {
+        "role": "DevOps Engineer",
+        "min": 118400,
+        "median": 138000,
+        "max": 230000
+      },
+      {
+        "role": "Data Scientist",
+        "min": 129600,
+        "median": 155000,
+        "max": 275000
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "name": "Figma",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Public Speaking",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Go (Golang)",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Digital Marketing",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Prompt Engineering",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Kubernetes",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Node.js",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Git",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-03-12T17:53:05.809Z"
+  },
+  {
+    "input": {
+      "industry": "Manufacturing & Industrial",
+      "specialization": "Quality Engineering"
+    },
+    "outlook": "Neutral",
+    "growth": "3.5%",
+    "demandLevel": "Medium",
+    "topSkills": [],
+    "trends": [
+      "Industry 5.0",
+      "Digital Twins",
+      "Sustainable Manufacturing"
+    ],
+    "salaryData": [
+      {
+        "role": "Industrial Automation",
+        "min": 92000,
+        "median": 105000,
+        "max": 165000
+      },
+      {
+        "role": "Supply Chain Management",
+        "min": 88000,
+        "median": 98000,
+        "max": 175000
+      },
+      {
+        "role": "Quality Engineering",
+        "min": 76000,
+        "median": 88000,
+        "max": 140000
+      },
+      {
+        "role": "Robotics Engineering",
+        "min": 104000,
+        "median": 120000,
+        "max": 190000
+      },
+      {
+        "role": "Lean Manufacturing",
+        "min": 84000,
+        "median": 95000,
+        "max": 155000
+      },
+      {
+        "role": "Product Design",
+        "min": 80000,
+        "median": 92000,
+        "max": 160000
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "name": "Six Sigma",
+        "category": "Manufacturing",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Rust",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Public Speaking",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "LLM Tuning",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "TypeScript",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "NoSQL",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Cybersecurity",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Blockchain",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-03-12T17:54:57.359Z"
+  },
+  {
+    "input": {
+      "industry": "Education & Training",
+      "specialization": "Educational Leadership"
+    },
+    "outlook": "Neutral",
+    "growth": "4%",
+    "demandLevel": "Medium",
+    "topSkills": [],
+    "trends": [
+      "Micro-Credentialing",
+      "Immersive Learning",
+      "AI Tutors"
+    ],
+    "salaryData": [
+      {
+        "role": "EdTech Development",
+        "min": 100000,
+        "median": 115000,
+        "max": 185000
+      },
+      {
+        "role": "Instructional Design",
+        "min": 76000,
+        "median": 85000,
+        "max": 135000
+      },
+      {
+        "role": "Curriculum Development",
+        "min": 70400,
+        "median": 78000,
+        "max": 125000
+      },
+      {
+        "role": "Educational Leadership",
+        "min": 92000,
+        "median": 105000,
+        "max": 170000
+      },
+      {
+        "role": "Online Learning Platforms",
+        "min": 88000,
+        "median": 100000,
+        "max": 160000
+      },
+      {
+        "role": "Data Analytics in Education",
+        "min": 84000,
+        "median": 95000,
+        "max": 155000
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "name": "CI/CD",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Public Speaking",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Prompt Engineering",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Ethical Hacking",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Python",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Rust",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Machine Learning",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "JavaScript",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-03-13T16:58:07.172Z"
+  },
+  {
+    "input": {
+      "industry": "Technology",
+      "specialization": "Cybersecurity Analyst"
+    },
+    "outlook": "Positive",
+    "growth": "14.5%",
+    "demandLevel": "High",
+    "topSkills": [
+      "Python",
+      "JavaScript",
+      "React.js",
+      "Node.js",
+      "AWS",
+      "Docker"
+    ],
+    "trends": [
+      "AI Agent Ecosystems",
+      "Post-Quantum Cryptography",
+      "Green Computing",
+      "Edge AI"
+    ],
+    "salaryData": [
+      {
+        "role": "AI/ML Engineer",
+        "min": 140000,
+        "median": 160000,
+        "max": 310000
+      },
+      {
+        "role": "Cybersecurity Analyst",
+        "min": 108000,
+        "median": 125000,
+        "max": 210000
+      },
+      {
+        "role": "Full-Stack Developer",
+        "min": 112000,
+        "median": 128000,
+        "max": 220000
+      },
+      {
+        "role": "Cloud Engineer",
+        "min": 124000,
+        "median": 142000,
+        "max": 245000
+      },
+      {
+        "role": "DevOps Engineer",
+        "min": 118400,
+        "median": 138000,
+        "max": 230000
+      },
+      {
+        "role": "Data Scientist",
+        "min": 129600,
+        "median": 155000,
+        "max": 275000
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "name": "TensorFlow",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Node.js",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Figma",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Rust",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Go (Golang)",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Agile Methodologies",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Python",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "NoSQL",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-03-13T17:10:13.786Z"
+  },
+  {
+    "input": {
+      "industry": "Education & Training",
+      "specialization": "EdTech Development"
+    },
+    "outlook": "Neutral",
+    "growth": "4%",
+    "demandLevel": "Medium",
+    "topSkills": [],
+    "trends": [
+      "Micro-Credentialing",
+      "Immersive Learning",
+      "AI Tutors"
+    ],
+    "salaryData": [
+      {
+        "role": "EdTech Development",
+        "min": 100000,
+        "median": 115000,
+        "max": 185000
+      },
+      {
+        "role": "Instructional Design",
+        "min": 76000,
+        "median": 85000,
+        "max": 135000
+      },
+      {
+        "role": "Curriculum Development",
+        "min": 70400,
+        "median": 78000,
+        "max": 125000
+      },
+      {
+        "role": "Educational Leadership",
+        "min": 92000,
+        "median": 105000,
+        "max": 170000
+      },
+      {
+        "role": "Online Learning Platforms",
+        "min": 88000,
+        "median": 100000,
+        "max": 160000
+      },
+      {
+        "role": "Data Analytics in Education",
+        "min": 84000,
+        "median": 95000,
+        "max": 155000
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "name": "Rust",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Python",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "JavaScript",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Digital Marketing",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "SEO",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Go (Golang)",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "TensorFlow",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "AWS",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-03-13T17:10:34.609Z"
+  },
+  {
+    "input": {
+      "industry": "Financial Services",
+      "specialization": "Corporate Finance"
+    },
+    "outlook": "Neutral",
+    "growth": "4.8%",
+    "demandLevel": "Medium",
+    "topSkills": [
+      "Financial Modeling",
+      "Risk Management",
+      "Accounting",
+      "Investment Analysis",
+      "FinTech",
+      "Regulatory Compliance"
+    ],
+    "trends": [
+      "DeFi Regulation",
+      "AI in Risk Assessment",
+      "CBDC Rollouts"
+    ],
+    "salaryData": [
+      {
+        "role": "Investment Banking",
+        "min": 152000,
+        "median": 170000,
+        "max": 450000
+      },
+      {
+        "role": "FinTech Development",
+        "min": 124000,
+        "median": 145000,
+        "max": 260000
+      },
+      {
+        "role": "Financial Analysis",
+        "min": 84000,
+        "median": 95000,
+        "max": 160000
+      },
+      {
+        "role": "Risk Management",
+        "min": 100000,
+        "median": 115000,
+        "max": 195000
+      },
+      {
+        "role": "Compliance Officer",
+        "min": 88000,
+        "median": 98000,
+        "max": 175000
+      },
+      {
+        "role": "Wealth Management",
+        "min": 96000,
+        "median": 105000,
+        "max": 280000
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "name": "Git",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Strategic Planning",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Public Speaking",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "AWS",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "SEO",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "CI/CD",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Go (Golang)",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Docker",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-03-13T17:10:52.259Z"
+  },
+  {
+    "input": {
+      "industry": "Technology",
+      "specialization": "Cybersecurity Analyst"
+    },
+    "outlook": "Positive",
+    "growth": "14.5%",
+    "demandLevel": "High",
+    "topSkills": [
+      "Python",
+      "JavaScript",
+      "React.js",
+      "Node.js",
+      "AWS",
+      "Docker"
+    ],
+    "trends": [
+      "AI Agent Ecosystems",
+      "Post-Quantum Cryptography",
+      "Green Computing",
+      "Edge AI"
+    ],
+    "salaryData": [
+      {
+        "role": "AI/ML Engineer",
+        "min": 140000,
+        "median": 160000,
+        "max": 310000
+      },
+      {
+        "role": "Cybersecurity Analyst",
+        "min": 108000,
+        "median": 125000,
+        "max": 210000
+      },
+      {
+        "role": "Full-Stack Developer",
+        "min": 112000,
+        "median": 128000,
+        "max": 220000
+      },
+      {
+        "role": "Cloud Engineer",
+        "min": 124000,
+        "median": 142000,
+        "max": 245000
+      },
+      {
+        "role": "DevOps Engineer",
+        "min": 118400,
+        "median": 138000,
+        "max": 230000
+      },
+      {
+        "role": "Data Scientist",
+        "min": 129600,
+        "median": 155000,
+        "max": 275000
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "name": "JavaScript",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "React.js",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Project Management",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "TensorFlow",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Git",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Node.js",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Negotiation",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Agile Methodologies",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-03-13T18:55:26.186Z"
+  },
+  {
+    "input": {
+      "industry": "Technology",
+      "specialization": "Cybersecurity Analyst"
+    },
+    "outlook": "Positive",
+    "growth": "14.5%",
+    "demandLevel": "High",
+    "topSkills": [
+      "Python",
+      "JavaScript",
+      "React.js",
+      "Node.js",
+      "AWS",
+      "Docker"
+    ],
+    "trends": [
+      "AI Agent Ecosystems",
+      "Post-Quantum Cryptography",
+      "Green Computing",
+      "Edge AI"
+    ],
+    "salaryData": [
+      {
+        "role": "AI/ML Engineer",
+        "min": 140000,
+        "median": 160000,
+        "max": 310000
+      },
+      {
+        "role": "Cybersecurity Analyst",
+        "min": 108000,
+        "median": 125000,
+        "max": 210000
+      },
+      {
+        "role": "Full-Stack Developer",
+        "min": 112000,
+        "median": 128000,
+        "max": 220000
+      },
+      {
+        "role": "Cloud Engineer",
+        "min": 124000,
+        "median": 142000,
+        "max": 245000
+      },
+      {
+        "role": "DevOps Engineer",
+        "min": 118400,
+        "median": 138000,
+        "max": 230000
+      },
+      {
+        "role": "Data Scientist",
+        "min": 129600,
+        "median": 155000,
+        "max": 275000
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "name": "Strategic Planning",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "CI/CD",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "TensorFlow",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Git",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "GraphQL",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "React.js",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Digital Marketing",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "LLM Tuning",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-03-13T18:55:45.720Z"
+  },
+  {
+    "input": {
+      "industry": "Technology",
+      "specialization": "Cybersecurity Analyst"
+    },
+    "outlook": "Positive",
+    "growth": "14.5%",
+    "demandLevel": "High",
+    "topSkills": [
+      "Python",
+      "JavaScript",
+      "React.js",
+      "Node.js",
+      "AWS",
+      "Docker"
+    ],
+    "trends": [
+      "AI Agent Ecosystems",
+      "Post-Quantum Cryptography",
+      "Green Computing",
+      "Edge AI"
+    ],
+    "salaryData": [
+      {
+        "role": "AI/ML Engineer",
+        "min": 140000,
+        "median": 160000,
+        "max": 310000
+      },
+      {
+        "role": "Cybersecurity Analyst",
+        "min": 108000,
+        "median": 125000,
+        "max": 210000
+      },
+      {
+        "role": "Full-Stack Developer",
+        "min": 112000,
+        "median": 128000,
+        "max": 220000
+      },
+      {
+        "role": "Cloud Engineer",
+        "min": 124000,
+        "median": 142000,
+        "max": 245000
+      },
+      {
+        "role": "DevOps Engineer",
+        "min": 118400,
+        "median": 138000,
+        "max": 230000
+      },
+      {
+        "role": "Data Scientist",
+        "min": 129600,
+        "median": 155000,
+        "max": 275000
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "name": "SEO",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "JavaScript",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "SQL",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Public Speaking",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "React.js",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Negotiation",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Docker",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Node.js",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-03-13T18:56:01.819Z"
+  },
+  {
+    "input": {
+      "industry": "Technology",
+      "specialization": "AI/ML Engineer"
+    },
+    "outlook": "Positive",
+    "growth": "14.5%",
+    "demandLevel": "High",
+    "topSkills": [
+      "Rust",
+      "PyTorch 3.0",
+      "Quantum SDKs",
+      "Agentic AI Frameworks",
+      "Kubernetes Native",
+      "GraphQL",
+      "WebAssembly"
+    ],
+    "trends": [
+      "AI Agent Ecosystems",
+      "Post-Quantum Cryptography",
+      "Green Computing",
+      "Edge AI"
+    ],
+    "salaryData": [
+      {
+        "role": "AI/ML Engineer",
+        "min": 140000,
+        "median": 160000,
+        "max": 310000
+      },
+      {
+        "role": "Cybersecurity Analyst",
+        "min": 108000,
+        "median": 125000,
+        "max": 210000
+      },
+      {
+        "role": "Full-Stack Developer",
+        "min": 112000,
+        "median": 128000,
+        "max": 220000
+      },
+      {
+        "role": "Cloud Engineer",
+        "min": 124000,
+        "median": 142000,
+        "max": 245000
+      },
+      {
+        "role": "DevOps Engineer",
+        "min": 118400,
+        "median": 138000,
+        "max": 230000
+      },
+      {
+        "role": "Data Scientist",
+        "min": 129600,
+        "median": 155000,
+        "max": 275000
+      }
+    ],
+    "matchedSkills": [
+      "Python",
+      "TensorFlow"
+    ],
+    "recommendedSkills": [
+      {
+        "name": "Rust",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "SQL",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Docker",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "GraphQL",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Project Management",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "SEO",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "TypeScript",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Solidity",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-03-14T17:51:36.573Z"
+  },
+  {
+    "input": {
+      "industry": "Technology",
+      "specialization": "AI/ML Engineer",
+      "experience": "0"
+    },
+    "outlook": "Positive",
+    "growth": "14.5%",
+    "demandLevel": "High",
+    "topSkills": [
+      "Rust",
+      "PyTorch 3.0",
+      "Quantum SDKs",
+      "Agentic AI Frameworks",
+      "Kubernetes Native",
+      "GraphQL",
+      "WebAssembly"
+    ],
+    "trends": [
+      "AI Agent Ecosystems",
+      "Post-Quantum Cryptography",
+      "Green Computing",
+      "Edge AI"
+    ],
+    "salaryData": [
+      {
+        "role": "AI/ML Engineer",
+        "min": 140000,
+        "median": 160000,
+        "max": 310000
+      },
+      {
+        "role": "Cybersecurity Analyst",
+        "min": 108000,
+        "median": 125000,
+        "max": 210000
+      },
+      {
+        "role": "Full-Stack Developer",
+        "min": 112000,
+        "median": 128000,
+        "max": 220000
+      },
+      {
+        "role": "Cloud Engineer",
+        "min": 124000,
+        "median": 142000,
+        "max": 245000
+      },
+      {
+        "role": "DevOps Engineer",
+        "min": 118400,
+        "median": 138000,
+        "max": 230000
+      },
+      {
+        "role": "Data Scientist",
+        "min": 129600,
+        "median": 155000,
+        "max": 275000
+      }
+    ],
+    "matchedSkills": [
+      "Python",
+      "React.js"
+    ],
+    "recommendedSkills": [
+      {
+        "name": "Project Management",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "JavaScript",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "GraphQL",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Ethical Hacking",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Blockchain",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Git",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Kubernetes",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Node.js",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-03-14T17:53:37.962Z"
+  },
+  {
+    "input": {
+      "industry": "Technology",
+      "specialization": "Full-Stack Developer",
+      "experience": "1"
+    },
+    "outlook": "Positive",
+    "growth": "14.5%",
+    "demandLevel": "High",
+    "topSkills": [
+      "Rust",
+      "PyTorch 3.0",
+      "Quantum SDKs",
+      "Agentic AI Frameworks",
+      "Kubernetes Native",
+      "GraphQL",
+      "WebAssembly"
+    ],
+    "trends": [
+      "AI Agent Ecosystems",
+      "Post-Quantum Cryptography",
+      "Green Computing",
+      "Edge AI"
+    ],
+    "salaryData": [
+      {
+        "role": "AI/ML Engineer",
+        "min": 140000,
+        "median": 160000,
+        "max": 310000
+      },
+      {
+        "role": "Cybersecurity Analyst",
+        "min": 108000,
+        "median": 125000,
+        "max": 210000
+      },
+      {
+        "role": "Full-Stack Developer",
+        "min": 112000,
+        "median": 128000,
+        "max": 220000
+      },
+      {
+        "role": "Cloud Engineer",
+        "min": 124000,
+        "median": 142000,
+        "max": 245000
+      },
+      {
+        "role": "DevOps Engineer",
+        "min": 118400,
+        "median": 138000,
+        "max": 230000
+      },
+      {
+        "role": "Data Scientist",
+        "min": 129600,
+        "median": 155000,
+        "max": 275000
+      }
+    ],
+    "matchedSkills": [
+      "Frontend developer",
+      "backend"
+    ],
+    "recommendedSkills": [
+      {
+        "name": "Kubernetes",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Ethical Hacking",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Node.js",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Cybersecurity",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Blockchain",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "Digital Marketing",
+        "category": "Business",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "CI/CD",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      },
+      {
+        "name": "PyTorch",
+        "category": "Technology",
+        "reason": "Highly relevant to your profile"
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-03-14T18:02:41.431Z"
+  },
+  {
+    "input": {
+      "industry": "Technology",
+      "specialization": "AI/ML Engineer",
+      "experience": 3,
+      "bio": ""
+    },
+    "outlook": "Positive",
+    "growth": "14.5%",
+    "demandLevel": "High",
+    "topSkills": [
+      "Rust",
+      "PyTorch 3.0",
+      "Quantum SDKs",
+      "Agentic AI Frameworks",
+      "Kubernetes Native",
+      "GraphQL",
+      "WebAssembly"
+    ],
+    "trends": [
+      "AI Agent Ecosystems",
+      "Post-Quantum Cryptography",
+      "Green Computing",
+      "Edge AI"
+    ],
+    "salaryData": [
+      {
+        "role": "AI/ML Engineer",
+        "min": 140000,
+        "median": 160000,
+        "max": 310000
+      },
+      {
+        "role": "Cybersecurity Analyst",
+        "min": 108000,
+        "median": 125000,
+        "max": 210000
+      },
+      {
+        "role": "Full-Stack Developer",
+        "min": 112000,
+        "median": 128000,
+        "max": 220000
+      },
+      {
+        "role": "Cloud Engineer",
+        "min": 124000,
+        "median": 142000,
+        "max": 245000
+      },
+      {
+        "role": "DevOps Engineer",
+        "min": 118400,
+        "median": 138000,
+        "max": 230000
+      },
+      {
+        "role": "Data Scientist",
+        "min": 129600,
+        "median": 155000,
+        "max": 275000
+      }
+    ],
+    "matchedSkills": [
+      {
+        "id": "tech_010",
+        "name": "Machine Learning",
+        "category": "Technology",
+        "tags": [
+          "data science",
+          "ai"
+        ],
+        "source": "dataset"
+      },
+      {
+        "id": "tech_001",
+        "name": "Python",
+        "category": "Technology",
+        "tags": [
+          "coding",
+          "backend",
+          "data science",
+          "scripting"
+        ],
+        "source": "dataset"
+      },
+      {
+        "id": "tech_003",
+        "name": "React.js",
+        "category": "Technology",
+        "tags": [
+          "frontend",
+          "framework",
+          "ui"
+        ],
+        "source": "dataset"
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "id": "tech_025",
+        "name": "LLM Tuning",
+        "category": "Technology",
+        "tags": [
+          "ai",
+          "nlp"
+        ],
+        "source": "dataset",
+        "score": 0.7537,
+        "reason": "Strong fit for the Technology market."
+      },
+      {
+        "id": "tech_024",
+        "name": "Prompt Engineering",
+        "category": "Technology",
+        "tags": [
+          "ai",
+          "generative"
+        ],
+        "source": "dataset",
+        "score": 0.7537,
+        "reason": "Strong fit for the Technology market."
+      },
+      {
+        "id": "tech_012",
+        "name": "PyTorch",
+        "category": "Technology",
+        "tags": [
+          "data science",
+          "ai",
+          "framework"
+        ],
+        "source": "dataset",
+        "score": 0.7537,
+        "reason": "Strong fit for the Technology market."
+      },
+      {
+        "id": "tech_011",
+        "name": "TensorFlow",
+        "category": "Technology",
+        "tags": [
+          "data science",
+          "ai",
+          "framework"
+        ],
+        "source": "dataset",
+        "score": 0.7537,
+        "reason": "Strong fit for the Technology market."
+      },
+      {
+        "id": "tech_005",
+        "name": "AWS",
+        "category": "Technology",
+        "tags": [
+          "cloud",
+          "infrastructure",
+          "devops"
+        ],
+        "source": "dataset",
+        "score": 0.5537,
+        "reason": "Strong fit for the Technology market."
+      },
+      {
+        "id": "tech_017",
+        "name": "Blockchain",
+        "category": "Technology",
+        "tags": [
+          "crypto",
+          "decentralized"
+        ],
+        "source": "dataset",
+        "score": 0.5537,
+        "reason": "Strong fit for the Technology market."
+      },
+      {
+        "id": "tech_014",
+        "name": "CI/CD",
+        "category": "Technology",
+        "tags": [
+          "devops",
+          "automation"
+        ],
+        "source": "dataset",
+        "score": 0.5537,
+        "reason": "Strong fit for the Technology market."
+      },
+      {
+        "id": "tech_015",
+        "name": "Cybersecurity",
+        "category": "Technology",
+        "tags": [
+          "security",
+          "network"
+        ],
+        "source": "dataset",
+        "score": 0.5537,
+        "reason": "Strong fit for the Technology market."
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-03-30T15:57:57.009Z"
+  },
+  {
+    "input": {
+      "industry": "Technology",
+      "specialization": "Full-Stack Developer",
+      "experience": 4,
+      "bio": ""
+    },
+    "outlook": "Positive",
+    "growth": "14.5%",
+    "demandLevel": "High",
+    "topSkills": [
+      "Rust",
+      "PyTorch 3.0",
+      "Quantum SDKs",
+      "Agentic AI Frameworks",
+      "Kubernetes Native",
+      "GraphQL",
+      "WebAssembly"
+    ],
+    "trends": [
+      "AI Agent Ecosystems",
+      "Post-Quantum Cryptography",
+      "Green Computing",
+      "Edge AI"
+    ],
+    "salaryData": [
+      {
+        "role": "AI/ML Engineer",
+        "min": 140000,
+        "median": 160000,
+        "max": 310000
+      },
+      {
+        "role": "Cybersecurity Analyst",
+        "min": 108000,
+        "median": 125000,
+        "max": 210000
+      },
+      {
+        "role": "Full-Stack Developer",
+        "min": 112000,
+        "median": 128000,
+        "max": 220000
+      },
+      {
+        "role": "Cloud Engineer",
+        "min": 124000,
+        "median": 142000,
+        "max": 245000
+      },
+      {
+        "role": "DevOps Engineer",
+        "min": 118400,
+        "median": 138000,
+        "max": 230000
+      },
+      {
+        "role": "Data Scientist",
+        "min": 129600,
+        "median": 155000,
+        "max": 275000
+      }
+    ],
+    "matchedSkills": [
+      {
+        "id": "tech_001",
+        "name": "Python",
+        "category": "Technology",
+        "tags": [
+          "coding",
+          "backend",
+          "data science",
+          "scripting"
+        ],
+        "source": "dataset"
+      },
+      {
+        "id": "tech_003",
+        "name": "React.js",
+        "category": "Technology",
+        "tags": [
+          "frontend",
+          "framework",
+          "ui"
+        ],
+        "source": "dataset"
+      },
+      {
+        "id": "tech_002",
+        "name": "JavaScript",
+        "category": "Technology",
+        "tags": [
+          "coding",
+          "frontend",
+          "backend",
+          "web"
+        ],
+        "source": "dataset"
+      },
+      {
+        "id": "tech_022",
+        "name": "TypeScript",
+        "category": "Technology",
+        "tags": [
+          "coding",
+          "frontend",
+          "backend"
+        ],
+        "source": "dataset"
+      },
+      {
+        "id": "tech_004",
+        "name": "Node.js",
+        "category": "Technology",
+        "tags": [
+          "backend",
+          "runtime",
+          "api"
+        ],
+        "source": "dataset"
+      },
+      {
+        "id": "tech_008",
+        "name": "SQL",
+        "category": "Technology",
+        "tags": [
+          "database",
+          "data"
+        ],
+        "source": "dataset"
+      },
+      {
+        "id": "crtv_001",
+        "name": "Graphic Design",
+        "category": "Creative",
+        "tags": [
+          "visual",
+          "art"
+        ],
+        "source": "dataset"
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "id": "tech_005",
+        "name": "AWS",
+        "category": "Technology",
+        "tags": [
+          "cloud",
+          "infrastructure",
+          "devops"
+        ],
+        "source": "dataset",
+        "score": 0.5537,
+        "reason": "Strong fit for the Technology market."
+      },
+      {
+        "id": "tech_017",
+        "name": "Blockchain",
+        "category": "Technology",
+        "tags": [
+          "crypto",
+          "decentralized"
+        ],
+        "source": "dataset",
+        "score": 0.5537,
+        "reason": "Strong fit for the Technology market."
+      },
+      {
+        "id": "tech_014",
+        "name": "CI/CD",
+        "category": "Technology",
+        "tags": [
+          "devops",
+          "automation"
+        ],
+        "source": "dataset",
+        "score": 0.5537,
+        "reason": "Strong fit for the Technology market."
+      },
+      {
+        "id": "tech_015",
+        "name": "Cybersecurity",
+        "category": "Technology",
+        "tags": [
+          "security",
+          "network"
+        ],
+        "source": "dataset",
+        "score": 0.5537,
+        "reason": "Strong fit for the Technology market."
+      },
+      {
+        "id": "tech_006",
+        "name": "Docker",
+        "category": "Technology",
+        "tags": [
+          "devops",
+          "containerization"
+        ],
+        "source": "dataset",
+        "score": 0.5537,
+        "reason": "Strong fit for the Technology market."
+      },
+      {
+        "id": "tech_016",
+        "name": "Ethical Hacking",
+        "category": "Technology",
+        "tags": [
+          "security",
+          "penetration testing"
+        ],
+        "source": "dataset",
+        "score": 0.5537,
+        "reason": "Strong fit for the Technology market."
+      },
+      {
+        "id": "tech_023",
+        "name": "Figma",
+        "category": "Technology",
+        "tags": [
+          "design",
+          "ui/ux"
+        ],
+        "source": "dataset",
+        "score": 0.5537,
+        "reason": "Strong fit for the Technology market."
+      },
+      {
+        "id": "tech_013",
+        "name": "Git",
+        "category": "Technology",
+        "tags": [
+          "version control",
+          "tools"
+        ],
+        "source": "dataset",
+        "score": 0.5537,
+        "reason": "Strong fit for the Technology market."
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-03-30T16:02:30.164Z"
+  },
+  {
+    "input": {
+      "industry": "Healthcare Life Sciences",
+      "specialization": "Medical Lab Tech",
+      "experience": 0,
+      "bio": ""
+    },
+    "outlook": "Positive",
+    "growth": "9.8%",
+    "demandLevel": "High",
+    "topSkills": [
+      "Bioinformatics",
+      "CRISPR Tech",
+      "Telemedicine Platforms",
+      "Regulatory Compliance (FDA AI)",
+      "Health Data Privacy",
+      "Clinical Data Management"
+    ],
+    "trends": [
+      "Personalized Medicine",
+      "Telehealth 2.0",
+      "AI Drug Discovery"
+    ],
+    "salaryData": [
+      {
+        "role": "Biomedical Engineering",
+        "min": 88000,
+        "median": 100000,
+        "max": 160000
+      },
+      {
+        "role": "Clinical Research",
+        "min": 76000,
+        "median": 85000,
+        "max": 140000
+      },
+      {
+        "role": "Medical Lab Tech",
+        "min": 60000,
+        "median": 68000,
+        "max": 105000
+      },
+      {
+        "role": "Dietetics/Nutrition",
+        "min": 62400,
+        "median": 72000,
+        "max": 110000
+      },
+      {
+        "role": "Biotechnology",
+        "min": 92000,
+        "median": 105000,
+        "max": 180000
+      },
+      {
+        "role": "Public Health",
+        "min": 72000,
+        "median": 82000,
+        "max": 145000
+      }
+    ],
+    "matchedSkills": [
+      {
+        "id": "tech_001",
+        "name": "Python",
+        "category": "Technology",
+        "tags": [
+          "coding",
+          "backend",
+          "data science",
+          "scripting"
+        ],
+        "source": "dataset"
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "id": "hlth_004",
+        "name": "Medical Imaging",
+        "category": "Healthcare",
+        "tags": [
+          "diagnostics",
+          "tech"
+        ],
+        "source": "dataset",
+        "score": 0.2926,
+        "reason": "Relevant for Medical Lab Tech."
+      },
+      {
+        "id": "edu_002",
+        "name": "Instructional Design",
+        "category": "Education",
+        "tags": [
+          "tech",
+          "teaching"
+        ],
+        "source": "dataset",
+        "score": 0.2296,
+        "reason": "Relevant for Medical Lab Tech."
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-01-05"
+    },
+    "timestamp": "2026-03-30T18:14:01.497Z"
+  }
+]
