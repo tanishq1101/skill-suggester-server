@@ -51,6 +51,19 @@ const db = {
             console.error('[DB] Read failed:', err);
             return [];
         }
+    },
+
+    /**
+     * Clear all history
+     */
+    clearHistory: () => {
+        try {
+            fs.writeFileSync(DB_FILE, JSON.stringify([], null, 2));
+            console.log('[DB] History cleared.');
+        } catch (err) {
+            console.error('[DB] Clear failed:', err);
+            throw err;
+        }
     }
 };
 

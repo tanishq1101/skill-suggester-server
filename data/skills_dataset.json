@@ -1,499 +1,148 @@
 [
-    {
-        "id": "tech_001",
-        "name": "Python",
-        "category": "Technology",
-        "tags": [
-            "coding",
-            "backend",
-            "data science",
-            "scripting"
-        ]
-    },
-    {
-        "id": "tech_002",
-        "name": "JavaScript",
-        "category": "Technology",
-        "tags": [
-            "coding",
-            "frontend",
-            "backend",
-            "web"
-        ]
-    },
-    {
-        "id": "tech_003",
-        "name": "React.js",
-        "category": "Technology",
-        "tags": [
-            "frontend",
-            "framework",
-            "ui"
-        ]
-    },
-    {
-        "id": "tech_004",
-        "name": "Node.js",
-        "category": "Technology",
-        "tags": [
-            "backend",
-            "runtime",
-            "api"
-        ]
-    },
-    {
-        "id": "tech_005",
-        "name": "AWS",
-        "category": "Technology",
-        "tags": [
-            "cloud",
-            "infrastructure",
-            "devops"
-        ]
-    },
-    {
-        "id": "tech_006",
-        "name": "Docker",
-        "category": "Technology",
-        "tags": [
-            "devops",
-            "containerization"
-        ]
-    },
-    {
-        "id": "tech_007",
-        "name": "Kubernetes",
-        "category": "Technology",
-        "tags": [
-            "devops",
-            "orchestration"
-        ]
-    },
-    {
-        "id": "tech_008",
-        "name": "SQL",
-        "category": "Technology",
-        "tags": [
-            "database",
-            "data"
-        ]
-    },
-    {
-        "id": "tech_009",
-        "name": "NoSQL",
-        "category": "Technology",
-        "tags": [
-            "database",
-            "data"
-        ]
-    },
-    {
-        "id": "tech_010",
-        "name": "Machine Learning",
-        "category": "Technology",
-        "tags": [
-            "data science",
-            "ai"
-        ]
-    },
-    {
-        "id": "tech_011",
-        "name": "TensorFlow",
-        "category": "Technology",
-        "tags": [
-            "data science",
-            "ai",
-            "framework"
-        ]
-    },
-    {
-        "id": "tech_012",
-        "name": "PyTorch",
-        "category": "Technology",
-        "tags": [
-            "data science",
-            "ai",
-            "framework"
-        ]
-    },
-    {
-        "id": "tech_013",
-        "name": "Git",
-        "category": "Technology",
-        "tags": [
-            "version control",
-            "tools"
-        ]
-    },
-    {
-        "id": "tech_014",
-        "name": "CI/CD",
-        "category": "Technology",
-        "tags": [
-            "devops",
-            "automation"
-        ]
-    },
-    {
-        "id": "tech_015",
-        "name": "Cybersecurity",
-        "category": "Technology",
-        "tags": [
-            "security",
-            "network"
-        ]
-    },
-    {
-        "id": "tech_016",
-        "name": "Ethical Hacking",
-        "category": "Technology",
-        "tags": [
-            "security",
-            "penetration testing"
-        ]
-    },
-    {
-        "id": "tech_017",
-        "name": "Blockchain",
-        "category": "Technology",
-        "tags": [
-            "crypto",
-            "decentralized"
-        ]
-    },
-    {
-        "id": "tech_018",
-        "name": "Solidity",
-        "category": "Technology",
-        "tags": [
-            "crypto",
-            "contract"
-        ]
-    },
-    {
-        "id": "tech_019",
-        "name": "Rust",
-        "category": "Technology",
-        "tags": [
-            "coding",
-            "systems"
-        ]
-    },
-    {
-        "id": "tech_020",
-        "name": "Go (Golang)",
-        "category": "Technology",
-        "tags": [
-            "coding",
-            "systems",
-            "backend"
-        ]
-    },
-    {
-        "id": "tech_021",
-        "name": "GraphQL",
-        "category": "Technology",
-        "tags": [
-            "api",
-            "query"
-        ]
-    },
-    {
-        "id": "tech_022",
-        "name": "TypeScript",
-        "category": "Technology",
-        "tags": [
-            "coding",
-            "frontend",
-            "backend"
-        ]
-    },
-    {
-        "id": "tech_023",
-        "name": "Figma",
-        "category": "Technology",
-        "tags": [
-            "design",
-            "ui/ux"
-        ]
-    },
-    {
-        "id": "tech_024",
-        "name": "Prompt Engineering",
-        "category": "Technology",
-        "tags": [
-            "ai",
-            "generative"
-        ]
-    },
-    {
-        "id": "tech_025",
-        "name": "LLM Tuning",
-        "category": "Technology",
-        "tags": [
-            "ai",
-            "nlp"
-        ]
-    },
-    {
-        "id": "fin_001",
-        "name": "Financial Modeling",
-        "category": "Financial Services",
-        "tags": [
-            "analysis",
-            "excel"
-        ]
-    },
-    {
-        "id": "fin_002",
-        "name": "Risk Management",
-        "category": "Financial Services",
-        "tags": [
-            "compliance",
-            "strategy"
-        ]
-    },
-    {
-        "id": "fin_003",
-        "name": "Accounting",
-        "category": "Financial Services",
-        "tags": [
-            "audit",
-            "tax"
-        ]
-    },
-    {
-        "id": "fin_004",
-        "name": "Investment Analysis",
-        "category": "Financial Services",
-        "tags": [
-            "stocks",
-            "portfolio"
-        ]
-    },
-    {
-        "id": "fin_005",
-        "name": "FinTech",
-        "category": "Financial Services",
-        "tags": [
-            "technology",
-            "banking"
-        ]
-    },
-    {
-        "id": "fin_006",
-        "name": "Regulatory Compliance",
-        "category": "Financial Services",
-        "tags": [
-            "legal",
-            "rules"
-        ]
-    },
-    {
-        "id": "fin_007",
-        "name": "Algorithmic Trading",
-        "category": "Financial Services",
-        "tags": [
-            "quant",
-            "coding"
-        ]
-    },
-    {
-        "id": "hlth_001",
-        "name": "Clinical Research",
-        "category": "Healthcare",
-        "tags": [
-            "trials",
-            "data"
-        ]
-    },
-    {
-        "id": "hlth_002",
-        "name": "Bioinformatics",
-        "category": "Healthcare",
-        "tags": [
-            "biology",
-            "data"
-        ]
-    },
-    {
-        "id": "hlth_003",
-        "name": "Telehealth",
-        "category": "Healthcare",
-        "tags": [
-            "remote",
-            "digital"
-        ]
-    },
-    {
-        "id": "hlth_004",
-        "name": "Medical Imaging",
-        "category": "Healthcare",
-        "tags": [
-            "diagnostics",
-            "tech"
-        ]
-    },
-    {
-        "id": "mfg_001",
-        "name": "Supply Chain Management",
-        "category": "Manufacturing",
-        "tags": [
-            "logistics",
-            "operations"
-        ]
-    },
-    {
-        "id": "mfg_002",
-        "name": "Six Sigma",
-        "category": "Manufacturing",
-        "tags": [
-            "quality",
-            "process"
-        ]
-    },
-    {
-        "id": "mfg_003",
-        "name": "Lean Manufacturing",
-        "category": "Manufacturing",
-        "tags": [
-            "efficiency",
-            "process"
-        ]
-    },
-    {
-        "id": "mfg_004",
-        "name": "CAD",
-        "category": "Manufacturing",
-        "tags": [
-            "design",
-            "engineering"
-        ]
-    },
-    {
-        "id": "mfg_005",
-        "name": "Robotics",
-        "category": "Manufacturing",
-        "tags": [
-            "automation",
-            "engineering"
-        ]
-    },
-    {
-        "id": "biz_001",
-        "name": "Project Management",
-        "category": "Business",
-        "tags": [
-            "leadership",
-            "organization"
-        ]
-    },
-    {
-        "id": "biz_002",
-        "name": "Agile Methodologies",
-        "category": "Business",
-        "tags": [
-            "process",
-            "scrum"
-        ]
-    },
-    {
-        "id": "biz_003",
-        "name": "Strategic Planning",
-        "category": "Business",
-        "tags": [
-            "leadership",
-            "vision"
-        ]
-    },
-    {
-        "id": "biz_004",
-        "name": "Public Speaking",
-        "category": "Business",
-        "tags": [
-            "communication",
-            "soft skill"
-        ]
-    },
-    {
-        "id": "biz_005",
-        "name": "Negotiation",
-        "category": "Business",
-        "tags": [
-            "communication",
-            "soft skill"
-        ]
-    },
-    {
-        "id": "biz_006",
-        "name": "Digital Marketing",
-        "category": "Business",
-        "tags": [
-            "marketing",
-            "social media"
-        ]
-    },
-    {
-        "id": "biz_007",
-        "name": "SEO",
-        "category": "Business",
-        "tags": [
-            "marketing",
-            "web"
-        ]
-    },
-    {
-        "id": "biz_008",
-        "name": "Content Strategy",
-        "category": "Business",
-        "tags": [
-            "marketing",
-            "writing"
-        ]
-    },
-    {
-        "id": "crtv_001",
-        "name": "Graphic Design",
-        "category": "Creative",
-        "tags": [
-            "visual",
-            "art"
-        ]
-    },
-    {
-        "id": "crtv_002",
-        "name": "Video Editing",
-        "category": "Creative",
-        "tags": [
-            "media",
-            "production"
-        ]
-    },
-    {
-        "id": "crtv_003",
-        "name": "UX Writing",
-        "category": "Creative",
-        "tags": [
-            "design",
-            "content"
-        ]
-    },
-    {
-        "id": "edu_001",
-        "name": "Curriculum Design",
-        "category": "Education",
-        "tags": [
-            "teaching",
-            "planning"
-        ]
-    },
-    {
-        "id": "edu_002",
-        "name": "Instructional Design",
-        "category": "Education",
-        "tags": [
-            "tech",
-            "teaching"
-        ]
-    }
+    { "id": "tech_001", "name": "Python", "category": "Technology", "tags": ["coding","backend","data science","scripting"] },
+    { "id": "tech_002", "name": "JavaScript", "category": "Technology", "tags": ["coding","frontend","backend","web"] },
+    { "id": "tech_003", "name": "React.js", "category": "Technology", "tags": ["frontend","framework","ui"] },
+    { "id": "tech_004", "name": "Node.js", "category": "Technology", "tags": ["backend","runtime","api"] },
+    { "id": "tech_005", "name": "AWS", "category": "Technology", "tags": ["cloud","infrastructure","devops"] },
+    { "id": "tech_006", "name": "Docker", "category": "Technology", "tags": ["devops","containerization"] },
+    { "id": "tech_007", "name": "Kubernetes", "category": "Technology", "tags": ["devops","orchestration"] },
+    { "id": "tech_008", "name": "SQL", "category": "Technology", "tags": ["database","data"] },
+    { "id": "tech_009", "name": "NoSQL", "category": "Technology", "tags": ["database","data"] },
+    { "id": "tech_010", "name": "Machine Learning", "category": "Technology", "tags": ["data science","ai"] },
+    { "id": "tech_011", "name": "TensorFlow", "category": "Technology", "tags": ["data science","ai","framework"] },
+    { "id": "tech_012", "name": "PyTorch", "category": "Technology", "tags": ["data science","ai","framework"] },
+    { "id": "tech_013", "name": "Git", "category": "Technology", "tags": ["version control","tools"] },
+    { "id": "tech_014", "name": "CI/CD", "category": "Technology", "tags": ["devops","automation"] },
+    { "id": "tech_015", "name": "Cybersecurity", "category": "Technology", "tags": ["security","network"] },
+    { "id": "tech_016", "name": "Ethical Hacking", "category": "Technology", "tags": ["security","penetration testing"] },
+    { "id": "tech_017", "name": "Blockchain", "category": "Technology", "tags": ["crypto","decentralized"] },
+    { "id": "tech_018", "name": "Solidity", "category": "Technology", "tags": ["crypto","smart contracts"] },
+    { "id": "tech_019", "name": "Rust", "category": "Technology", "tags": ["coding","systems"] },
+    { "id": "tech_020", "name": "Go (Golang)", "category": "Technology", "tags": ["coding","systems","backend"] },
+    { "id": "tech_021", "name": "GraphQL", "category": "Technology", "tags": ["api","query"] },
+    { "id": "tech_022", "name": "TypeScript", "category": "Technology", "tags": ["coding","frontend","backend"] },
+    { "id": "tech_023", "name": "Figma", "category": "Technology", "tags": ["design","ui/ux","prototyping"] },
+    { "id": "tech_024", "name": "Prompt Engineering", "category": "Technology", "tags": ["ai","generative","llm"] },
+    { "id": "tech_025", "name": "LLM Fine-Tuning", "category": "Technology", "tags": ["ai","nlp","deep learning"] },
+    { "id": "tech_026", "name": "Vue.js", "category": "Technology", "tags": ["frontend","framework","javascript"] },
+    { "id": "tech_027", "name": "Next.js", "category": "Technology", "tags": ["frontend","framework","react","ssr"] },
+    { "id": "tech_028", "name": "Flutter", "category": "Technology", "tags": ["mobile","cross-platform","dart"] },
+    { "id": "tech_029", "name": "Swift", "category": "Technology", "tags": ["mobile","ios","apple"] },
+    { "id": "tech_030", "name": "Kotlin", "category": "Technology", "tags": ["mobile","android","jvm"] },
+    { "id": "tech_031", "name": "Azure", "category": "Technology", "tags": ["cloud","microsoft","devops"] },
+    { "id": "tech_032", "name": "Google Cloud Platform", "category": "Technology", "tags": ["cloud","infrastructure","gcp"] },
+    { "id": "tech_033", "name": "Terraform", "category": "Technology", "tags": ["iac","devops","cloud"] },
+    { "id": "tech_034", "name": "Ansible", "category": "Technology", "tags": ["automation","devops","configuration"] },
+    { "id": "tech_035", "name": "Redis", "category": "Technology", "tags": ["database","cache","nosql"] },
+    { "id": "tech_036", "name": "PostgreSQL", "category": "Technology", "tags": ["database","sql","relational"] },
+    { "id": "tech_037", "name": "MongoDB", "category": "Technology", "tags": ["database","nosql","document"] },
+    { "id": "tech_038", "name": "Apache Kafka", "category": "Technology", "tags": ["streaming","messaging","data pipeline"] },
+    { "id": "tech_039", "name": "Spark (Apache)", "category": "Technology", "tags": ["big data","data engineering","processing"] },
+    { "id": "tech_040", "name": "Pandas", "category": "Technology", "tags": ["data science","python","analysis"] },
+    { "id": "tech_041", "name": "Scikit-learn", "category": "Technology", "tags": ["machine learning","python","data science"] },
+    { "id": "tech_042", "name": "Computer Vision", "category": "Technology", "tags": ["ai","imaging","deep learning"] },
+    { "id": "tech_043", "name": "NLP / Natural Language Processing", "category": "Technology", "tags": ["ai","text","deep learning"] },
+    { "id": "tech_044", "name": "WebAssembly", "category": "Technology", "tags": ["web","performance","low-level"] },
+    { "id": "tech_045", "name": "REST API Design", "category": "Technology", "tags": ["api","backend","architecture"] },
+    { "id": "tech_046", "name": "Microservices Architecture", "category": "Technology", "tags": ["architecture","backend","distributed"] },
+    { "id": "tech_047", "name": "SIEM & Log Analysis", "category": "Technology", "tags": ["security","monitoring","analysis"] },
+    { "id": "tech_048", "name": "Zero Trust Security", "category": "Technology", "tags": ["security","network","architecture"] },
+    { "id": "tech_049", "name": "Quantum Computing Basics", "category": "Technology", "tags": ["emerging","qiskit","quantum"] },
+    { "id": "tech_050", "name": "Edge Computing", "category": "Technology", "tags": ["iot","distributed","cloud"] },
+    { "id": "fin_001", "name": "Financial Modeling", "category": "Financial Services", "tags": ["analysis","excel","valuation"] },
+    { "id": "fin_002", "name": "Risk Management", "category": "Financial Services", "tags": ["compliance","strategy","derivatives"] },
+    { "id": "fin_003", "name": "Accounting", "category": "Financial Services", "tags": ["audit","tax","ifrs"] },
+    { "id": "fin_004", "name": "Investment Analysis", "category": "Financial Services", "tags": ["stocks","portfolio","equity"] },
+    { "id": "fin_005", "name": "FinTech", "category": "Financial Services", "tags": ["technology","banking","payments"] },
+    { "id": "fin_006", "name": "Regulatory Compliance", "category": "Financial Services", "tags": ["legal","kyc","aml"] },
+    { "id": "fin_007", "name": "Algorithmic Trading", "category": "Financial Services", "tags": ["quant","coding","hft"] },
+    { "id": "fin_008", "name": "Derivatives & Options", "category": "Financial Services", "tags": ["trading","hedge","risk"] },
+    { "id": "fin_009", "name": "ESG Investing", "category": "Financial Services", "tags": ["sustainability","portfolio","impact"] },
+    { "id": "fin_010", "name": "Wealth Management", "category": "Financial Services", "tags": ["advisory","portfolio","client"] },
+    { "id": "fin_011", "name": "Bloomberg Terminal", "category": "Financial Services", "tags": ["tools","trading","data"] },
+    { "id": "fin_012", "name": "Credit Analysis", "category": "Financial Services", "tags": ["lending","risk","banking"] },
+    { "id": "fin_013", "name": "RegTech (Regulatory Technology)", "category": "Financial Services", "tags": ["compliance","ai","automation"] },
+    { "id": "hlth_001", "name": "Clinical Research", "category": "Healthcare Life Sciences", "tags": ["trials","data","fda"] },
+    { "id": "hlth_002", "name": "Bioinformatics", "category": "Healthcare Life Sciences", "tags": ["biology","data","genomics"] },
+    { "id": "hlth_003", "name": "Telehealth", "category": "Healthcare Life Sciences", "tags": ["remote","digital","platform"] },
+    { "id": "hlth_004", "name": "Medical Imaging", "category": "Healthcare Life Sciences", "tags": ["diagnostics","radiology","ai"] },
+    { "id": "hlth_005", "name": "CRISPR Gene Editing", "category": "Healthcare Life Sciences", "tags": ["genomics","biotech","research"] },
+    { "id": "hlth_006", "name": "Pharmacovigilance", "category": "Healthcare Life Sciences", "tags": ["drug safety","regulatory","monitoring"] },
+    { "id": "hlth_007", "name": "Electronic Health Records (EHR)", "category": "Healthcare Life Sciences", "tags": ["health it","hl7","fhir"] },
+    { "id": "hlth_008", "name": "Clinical Data Management", "category": "Healthcare Life Sciences", "tags": ["trials","data","validation"] },
+    { "id": "mfg_001", "name": "Supply Chain Management", "category": "Manufacturing & Industrial", "tags": ["logistics","operations","erp"] },
+    { "id": "mfg_002", "name": "Six Sigma", "category": "Manufacturing & Industrial", "tags": ["quality","process","black belt"] },
+    { "id": "mfg_003", "name": "Lean Manufacturing", "category": "Manufacturing & Industrial", "tags": ["efficiency","toyota","kaizen"] },
+    { "id": "mfg_004", "name": "CAD / CAM", "category": "Manufacturing & Industrial", "tags": ["design","engineering","solidworks"] },
+    { "id": "mfg_005", "name": "Robotics Engineering", "category": "Manufacturing & Industrial", "tags": ["automation","plc","cobots"] },
+    { "id": "mfg_006", "name": "Digital Twins", "category": "Manufacturing & Industrial", "tags": ["simulation","iot","predictive"] },
+    { "id": "mfg_007", "name": "PLC Programming", "category": "Manufacturing & Industrial", "tags": ["automation","siemens","scada"] },
+    { "id": "mfg_008", "name": "Additive Manufacturing / 3D Printing", "category": "Manufacturing & Industrial", "tags": ["prototyping","design","materials"] },
+    { "id": "biz_001", "name": "Project Management", "category": "Business", "tags": ["leadership","pmp","organization"] },
+    { "id": "biz_002", "name": "Agile Methodologies", "category": "Business", "tags": ["scrum","kanban","sprint"] },
+    { "id": "biz_003", "name": "Strategic Planning", "category": "Business", "tags": ["leadership","vision","okr"] },
+    { "id": "biz_004", "name": "Public Speaking", "category": "Business", "tags": ["communication","presentation","soft skill"] },
+    { "id": "biz_005", "name": "Negotiation", "category": "Business", "tags": ["communication","sales","soft skill"] },
+    { "id": "biz_006", "name": "Digital Marketing", "category": "Business", "tags": ["marketing","social media","seo"] },
+    { "id": "biz_007", "name": "SEO / SEM", "category": "Business", "tags": ["marketing","google","web"] },
+    { "id": "biz_008", "name": "Content Strategy", "category": "Business", "tags": ["marketing","writing","brand"] },
+    { "id": "biz_009", "name": "Data Analysis", "category": "Business", "tags": ["excel","bi","reporting"] },
+    { "id": "biz_010", "name": "Business Intelligence (BI)", "category": "Business", "tags": ["tableau","power bi","data"] },
+    { "id": "biz_011", "name": "CRM Software", "category": "Business", "tags": ["salesforce","hubspot","customer"] },
+    { "id": "biz_012", "name": "Leadership & Team Management", "category": "Business", "tags": ["soft skill","management","hr"] },
+    { "id": "biz_013", "name": "Change Management", "category": "Business", "tags": ["transformation","consulting","process"] },
+    { "id": "biz_014", "name": "Product Management", "category": "Business", "tags": ["roadmap","strategy","agile"] },
+    { "id": "crtv_001", "name": "Graphic Design", "category": "Creative & Media", "tags": ["visual","adobe","branding"] },
+    { "id": "crtv_002", "name": "Video Editing", "category": "Creative & Media", "tags": ["premiere","davinci","production"] },
+    { "id": "crtv_003", "name": "UX Writing", "category": "Creative & Media", "tags": ["content","design","microcopy"] },
+    { "id": "crtv_004", "name": "Motion Graphics", "category": "Creative & Media", "tags": ["after effects","animation","visual"] },
+    { "id": "crtv_005", "name": "3D Modeling", "category": "Creative & Media", "tags": ["blender","maya","visualization"] },
+    { "id": "crtv_006", "name": "Brand Strategy", "category": "Creative & Media", "tags": ["marketing","identity","storytelling"] },
+    { "id": "crtv_007", "name": "Podcast Production", "category": "Creative & Media", "tags": ["audio","content","interviewing"] },
+    { "id": "crtv_008", "name": "Photography", "category": "Creative & Media", "tags": ["visual","lightroom","media"] },
+    { "id": "crtv_009", "name": "UI Design", "category": "Creative & Media", "tags": ["figma","interaction","prototype"] },
+    { "id": "crtv_010", "name": "Copywriting", "category": "Creative & Media", "tags": ["writing","marketing","persuasion"] },
+    { "id": "edu_001", "name": "Curriculum Design", "category": "Education & Training", "tags": ["teaching","instructional","pedagogy"] },
+    { "id": "edu_002", "name": "Instructional Design", "category": "Education & Training", "tags": ["elearning","lms","addie"] },
+    { "id": "edu_003", "name": "Educational Technology (EdTech)", "category": "Education & Training", "tags": ["digital","platform","learning"] },
+    { "id": "edu_004", "name": "Gamification", "category": "Education & Training", "tags": ["engagement","learning","game-based"] },
+    { "id": "edu_005", "name": "Adult Learning Theory", "category": "Education & Training", "tags": ["andragogy","training","facilitation"] },
+    { "id": "edu_006", "name": "Learning Management Systems (LMS)", "category": "Education & Training", "tags": ["moodle","canvas","elearning"] },
+    { "id": "edu_007", "name": "Educational Data Mining", "category": "Education & Training", "tags": ["analytics","research","learning"] },
+    { "id": "enrg_001", "name": "Renewable Energy Systems", "category": "Energy & Utilities", "tags": ["solar","wind","sustainability"] },
+    { "id": "enrg_002", "name": "Power Systems Analysis", "category": "Energy & Utilities", "tags": ["electrical","grid","engineering"] },
+    { "id": "enrg_003", "name": "Energy Storage Technologies", "category": "Energy & Utilities", "tags": ["battery","grid","ev"] },
+    { "id": "enrg_004", "name": "SCADA Systems", "category": "Energy & Utilities", "tags": ["control","monitoring","industrial"] },
+    { "id": "enrg_005", "name": "Carbon Capture & Storage", "category": "Energy & Utilities", "tags": ["ccs","climate","environment"] },
+    { "id": "enrg_006", "name": "Energy Policy & Regulation", "category": "Energy & Utilities", "tags": ["government","compliance","law"] },
+    { "id": "rtl_001", "name": "E-commerce Management", "category": "Retail & Consumer", "tags": ["shopify","amazon","online"] },
+    { "id": "rtl_002", "name": "Supply Chain Logistics", "category": "Retail & Consumer", "tags": ["warehousing","last-mile","fulfillment"] },
+    { "id": "rtl_003", "name": "Merchandising", "category": "Retail & Consumer", "tags": ["buying","planning","products"] },
+    { "id": "rtl_004", "name": "Customer Experience Design", "category": "Retail & Consumer", "tags": ["cx","ux","journey mapping"] },
+    { "id": "rtl_005", "name": "Retail Analytics", "category": "Retail & Consumer", "tags": ["data","inventory","forecasting"] },
+    { "id": "rtl_006", "name": "Omnichannel Strategy", "category": "Retail & Consumer", "tags": ["retail","unified","customer"] },
+    { "id": "tel_001", "name": "5G Network Engineering", "category": "Telecommunications & Logistics", "tags": ["wireless","rf","telecom"] },
+    { "id": "tel_002", "name": "Network Security", "category": "Telecommunications & Logistics", "tags": ["firewall","ips","monitoring"] },
+    { "id": "tel_003", "name": "RF Engineering", "category": "Telecommunications & Logistics", "tags": ["radio","antenna","spectrum"] },
+    { "id": "tel_004", "name": "IoT Protocols", "category": "Telecommunications & Logistics", "tags": ["mqtt","coap","zigbee"] },
+    { "id": "tel_005", "name": "Logistics Software (TMS/WMS)", "category": "Telecommunications & Logistics", "tags": ["sap","oracle","supply chain"] },
+    { "id": "tel_006", "name": "Autonomous Systems", "category": "Telecommunications & Logistics", "tags": ["drones","robotics","ai"] },
+    { "id": "ps_001", "name": "Management Consulting", "category": "Professional Services", "tags": ["strategy","mckinsey","business"] },
+    { "id": "ps_002", "name": "IT Consulting", "category": "Professional Services", "tags": ["digital","transformation","enterprise"] },
+    { "id": "ps_003", "name": "Legal Research", "category": "Professional Services", "tags": ["law","case study","compliance"] },
+    { "id": "ps_004", "name": "Sustainability Consulting", "category": "Professional Services", "tags": ["esg","climate","impact"] },
+    { "id": "ps_005", "name": "HR Analytics", "category": "Professional Services", "tags": ["people","data","workforce"] },
+    { "id": "ps_006", "name": "Executive Coaching", "category": "Professional Services", "tags": ["leadership","development","soft skill"] },
+    { "id": "gov_001", "name": "Policy Analysis", "category": "Government & Public Sector", "tags": ["research","legislation","advocacy"] },
+    { "id": "gov_002", "name": "Public Administration", "category": "Government & Public Sector", "tags": ["management","governance","nonprofit"] },
+    { "id": "gov_003", "name": "Grant Writing", "category": "Government & Public Sector", "tags": ["funding","nonprofit","writing"] },
+    { "id": "gov_004", "name": "Urban Planning", "category": "Government & Public Sector", "tags": ["city","zoning","GIS"] },
+    { "id": "gov_005", "name": "GIS & Spatial Analysis", "category": "Government & Public Sector", "tags": ["maps","data","arcgis"] },
+    { "id": "gov_006", "name": "Cybersecurity for Government", "category": "Government & Public Sector", "tags": ["federal","nist","clearance"] },
+    { "id": "re_001", "name": "Real Estate Valuation", "category": "Real Estate & Construction", "tags": ["appraisal","market analysis","cre"] },
+    { "id": "re_002", "name": "BIM (Building Information Modeling)", "category": "Real Estate & Construction", "tags": ["revit","architecture","construction"] },
+    { "id": "re_003", "name": "Construction Project Management", "category": "Real Estate & Construction", "tags": ["site","scheduling","budget"] },
+    { "id": "re_004", "name": "Property Investment Analysis", "category": "Real Estate & Construction", "tags": ["roi","cap rate","portfolio"] },
+    { "id": "re_005", "name": "Sustainable Architecture", "category": "Real Estate & Construction", "tags": ["leed","green","design"] },
+    { "id": "re_006", "name": "Facility Management", "category": "Real Estate & Construction", "tags": ["operations","maintenance","building"] }
 ]

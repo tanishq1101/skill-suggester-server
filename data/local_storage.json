@@ -4123,5 +4123,289 @@
       "lastUpdated": "2026-01-05"
     },
     "timestamp": "2026-03-30T18:14:01.497Z"
+  },
+  {
+    "input": {
+      "industry": "Technology",
+      "specialization": "AI/ML Engineer",
+      "experience": 2,
+      "bio": ""
+    },
+    "outlook": "Positive",
+    "growth": "14.5%",
+    "demandLevel": "High",
+    "avgSalary": 158000,
+    "jobOpenings": 420000,
+    "topSkills": [
+      "Rust",
+      "PyTorch 3.0",
+      "Quantum SDKs",
+      "Agentic AI Frameworks",
+      "Kubernetes Native",
+      "GraphQL",
+      "WebAssembly"
+    ],
+    "trends": [
+      {
+        "title": "AI Agent Ecosystems",
+        "summary": "Shift from copilots to fully autonomous agentic workflows standardizing in enterprise.",
+        "hot": true
+      },
+      {
+        "title": "Post-Quantum Cryptography",
+        "summary": "NIST standards adoption driving massive demand for security overhauls.",
+        "hot": false
+      },
+      {
+        "title": "Green Computing",
+        "summary": "Sustainability metrics becoming a core KPI for cloud architecture.",
+        "hot": false
+      },
+      {
+        "title": "Edge AI",
+        "summary": "Processing on device is becoming the norm for privacy and speed.",
+        "hot": true
+      },
+      {
+        "title": "Platform Engineering",
+        "summary": "Internal developer platforms (IDPs) replacing bespoke infrastructure scripts.",
+        "hot": true
+      }
+    ],
+    "salaryData": [
+      {
+        "role": "AI/ML Engineer",
+        "min": 140000,
+        "median": 160000,
+        "max": 310000
+      },
+      {
+        "role": "Cybersecurity Analyst",
+        "min": 108000,
+        "median": 125000,
+        "max": 210000
+      },
+      {
+        "role": "Full-Stack Developer",
+        "min": 112000,
+        "median": 128000,
+        "max": 220000
+      },
+      {
+        "role": "Cloud Engineer",
+        "min": 124000,
+        "median": 142000,
+        "max": 245000
+      },
+      {
+        "role": "DevOps Engineer",
+        "min": 118400,
+        "median": 138000,
+        "max": 230000
+      },
+      {
+        "role": "Data Scientist",
+        "min": 129600,
+        "median": 155000,
+        "max": 275000
+      },
+      {
+        "role": "Software Architect",
+        "min": 148000,
+        "median": 170000,
+        "max": 320000
+      },
+      {
+        "role": "Blockchain Developer",
+        "min": 128000,
+        "median": 150000,
+        "max": 260000
+      }
+    ],
+    "certifications": [
+      "AWS Solutions Architect",
+      "Google Professional Cloud Architect",
+      "CKA (Kubernetes)",
+      "CISSP"
+    ],
+    "learningPath": {
+      "beginner": [
+        "Python",
+        "JavaScript",
+        "SQL",
+        "Git"
+      ],
+      "intermediate": [
+        "React.js",
+        "Node.js",
+        "Docker",
+        "REST API Design"
+      ],
+      "advanced": [
+        "Kubernetes",
+        "Machine Learning",
+        "Microservices Architecture",
+        "CI/CD"
+      ]
+    },
+    "companiesHiring": [
+      "Google",
+      "Microsoft",
+      "Stripe",
+      "Cloudflare",
+      "OpenAI",
+      "Anthropic"
+    ],
+    "careerTimeline": {
+      "timeToPromotion": "1–2 years",
+      "salaryGrowthRate": "12–18%",
+      "experienceLevel": "Mid-Level"
+    },
+    "matchedSkills": [
+      {
+        "id": "tech_040",
+        "name": "Pandas",
+        "category": "Technology",
+        "tags": [
+          "data science",
+          "python",
+          "analysis"
+        ],
+        "source": "dataset"
+      },
+      {
+        "id": "tech_001",
+        "name": "Python",
+        "category": "Technology",
+        "tags": [
+          "coding",
+          "backend",
+          "data science",
+          "scripting"
+        ],
+        "source": "dataset"
+      },
+      {
+        "id": "tech_010",
+        "name": "Machine Learning",
+        "category": "Technology",
+        "tags": [
+          "data science",
+          "ai"
+        ],
+        "source": "dataset"
+      }
+    ],
+    "recommendedSkills": [
+      {
+        "id": "tech_042",
+        "name": "Computer Vision",
+        "category": "Technology",
+        "tags": [
+          "ai",
+          "imaging",
+          "deep learning"
+        ],
+        "source": "dataset",
+        "score": 0.7658,
+        "reason": "Strong fit for the Technology market."
+      },
+      {
+        "id": "tech_025",
+        "name": "LLM Fine-Tuning",
+        "category": "Technology",
+        "tags": [
+          "ai",
+          "nlp",
+          "deep learning"
+        ],
+        "source": "dataset",
+        "score": 0.7658,
+        "reason": "Strong fit for the Technology market."
+      },
+      {
+        "id": "tech_043",
+        "name": "NLP / Natural Language Processing",
+        "category": "Technology",
+        "tags": [
+          "ai",
+          "text",
+          "deep learning"
+        ],
+        "source": "dataset",
+        "score": 0.7658,
+        "reason": "Strong fit for the Technology market."
+      },
+      {
+        "id": "tech_024",
+        "name": "Prompt Engineering",
+        "category": "Technology",
+        "tags": [
+          "ai",
+          "generative",
+          "llm"
+        ],
+        "source": "dataset",
+        "score": 0.7658,
+        "reason": "Strong fit for the Technology market."
+      },
+      {
+        "id": "tech_012",
+        "name": "PyTorch",
+        "category": "Technology",
+        "tags": [
+          "data science",
+          "ai",
+          "framework"
+        ],
+        "source": "dataset",
+        "score": 0.7658,
+        "reason": "Strong fit for the Technology market."
+      },
+      {
+        "id": "tech_041",
+        "name": "Scikit-learn",
+        "category": "Technology",
+        "tags": [
+          "machine learning",
+          "python",
+          "data science"
+        ],
+        "source": "dataset",
+        "score": 0.7658,
+        "reason": "Strong fit for the Technology market."
+      },
+      {
+        "id": "tech_011",
+        "name": "TensorFlow",
+        "category": "Technology",
+        "tags": [
+          "data science",
+          "ai",
+          "framework"
+        ],
+        "source": "dataset",
+        "score": 0.7658,
+        "reason": "Strong fit for the Technology market."
+      },
+      {
+        "id": "tech_034",
+        "name": "Ansible",
+        "category": "Technology",
+        "tags": [
+          "automation",
+          "devops",
+          "configuration"
+        ],
+        "source": "dataset",
+        "score": 0.5658,
+        "reason": "Strong fit for the Technology market."
+      }
+    ],
+    "meta": {
+      "source": "Global Job Market Index (Simulated)",
+      "lastUpdated": "2026-04-01"
+    },
+    "timestamp": "2026-04-04T17:57:03.300Z"
   }
 ]

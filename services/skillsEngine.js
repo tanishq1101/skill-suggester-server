@@ -396,6 +396,51 @@ const skillsEngine = {
             .filter(skill => skill.category === industry)
             .slice(0, 6)
             .map(skill => skill.name);
+    },
+
+    /**
+     * Get all unique categories with skill counts
+     */
+    getCategories: () => {
+        const counts = {};
+        normalizedDataset.forEach(skill => {
+            counts[skill.category] = (counts[skill.category] || 0) + 1;
+        });
+        return Object.entries(counts)
+            .map(([name, count]) => ({ name, count }))
+            .sort((a, b) => b.count - a.count);
+    },
+
+    /**
+     * Get trending skills for a given industry category
+     */
+    getTrendingSkills: (industry) => {
+        const filtered = industry
+            ? normalizedDataset.filter(s => s.category === industry)
+            : normalizedDataset;
+
+        return filtered.slice(0, 10).map(s => ({
+            id: s.id,
+            name: s.name,
+            category: s.category,
+            tags: s.tags
+        }));
+    },
+
+    /**
+     * Get all skills, optionally filtered by category
+     */
+    getAllSkills: (category) => {
+        const filtered = category
+            ? normalizedDataset.filter(s => s.category === category)
+            : normalizedDataset;
+
+        return filtered.map(s => ({
+            id: s.id,
+            name: s.name,
+            category: s.category,
+            tags: s.tags
+        }));
     }
 };
 

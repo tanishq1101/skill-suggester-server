@@ -13,22 +13,14 @@ function sanitizeText(value, maxLength = MAX_TEXT_LENGTH) {
 
 function normalizeSkillsInput(skills) {
     if (Array.isArray(skills)) {
-        return skills
-            .map(skill => sanitizeText(String(skill), 80))
-            .filter(Boolean)
-            .join(', ');
+        return skills.map(s => sanitizeText(String(s), 80)).filter(Boolean).join(', ');
     }
-
-    if (typeof skills === 'string') {
-        return sanitizeText(skills, MAX_SKILLS_LENGTH);
-    }
-
+    if (typeof skills === 'string') return sanitizeText(skills, MAX_SKILLS_LENGTH);
     return '';
 }
 
 function parseExperience(value) {
     if (value === undefined || value === null || value === '') return undefined;
-
     const parsed = Number(value);
     if (!Number.isFinite(parsed)) return null;
     if (parsed < 0 || parsed > 50) return null;
@@ -36,16 +28,30 @@ function parseExperience(value) {
 }
 
 function buildRecommendationReason(skill, industry, specialization) {
-    if (skill.category === industry) {
-        return `Strong fit for the ${industry} market.`;
-    }
-
+    if (skill.category === industry) return `Strong fit for the ${industry} market.`;
     return `Relevant for ${specialization}.`;
 }
 
 /**
+ * Estimate career timeline based on experience
+ */
+function estimateCareerTimeline(experience, demandLevel) {
+    const exp = Number(experience) || 0;
+    const demand = demandLevel || 'Medium';
+
+    let timeToPromotion;
+    if (exp < 2) timeToPromotion = '2–3 years';
+    else if (exp < 5) timeToPromotion = '1–2 years';
+    else if (exp < 10) timeToPromotion = '6–18 months';
+    else timeToPromotion = '3–12 months';
+
+    const salaryGrowthRate = demand === 'High' ? '12–18%' : demand === 'Medium' ? '6–10%' : '3–5%';
+
+    return { timeToPromotion, salaryGrowthRate, experienceLevel: exp < 2 ? 'Junior' : exp < 5 ? 'Mid-Level' : exp < 10 ? 'Senior' : 'Principal/Staff' };
+}
+
+/**
  * POST /api/analyze
- * Analyzes user profile and returns market insights
  */
 const analyzeProfile = async (req, res) => {
     try {
@@ -61,39 +67,34 @@ const analyzeProfile = async (req, res) => {
             if (!specialization) details.specialization = 'Specialization is required.';
             if (!userSkillsRaw) details.skills = 'At least one skill is required.';
             if (experience === null) details.experience = 'Experience must be a number between 0 and 50.';
-
-            return res.status(400).json({
-                error: 'Invalid request payload',
-                details
-            });
+            return res.status(400).json({ error: 'Invalid request payload', details });
         }
 
         console.log(`[Analyze] Request: Industry="${industry}", Spec="${specialization}"`);
 
-        // 1. Parse & match user skills
         const userSkillsList = skillsEngine.matchSkills(userSkillsRaw);
         console.log(`[Analyze] Matched Skills: ${userSkillsList.length}`);
 
-        // 2. Fetch market data
         const marketData = await dataService.getMarketData(industry, specialization);
 
-        // 3. Generate recommendations
-        const recommendedSkills = skillsEngine.recommendSkills(
-            industry,
-            specialization,
-            userSkillsList
-        );
+        const recommendedSkills = skillsEngine.recommendSkills(industry, specialization, userSkillsList);
         const topSkills = skillsEngine.getTopSkills(industry, marketData.topSkills);
+        const careerTimeline = estimateCareerTimeline(experience, marketData.demandLevel);
 
-        // 4. Build response
         const response = {
             input: { industry, specialization, experience, bio },
             outlook: marketData.outlook || 'Neutral',
             growth: marketData.growth || '2%',
             demandLevel: marketData.demandLevel || 'Medium',
-            topSkills: topSkills,
+            avgSalary: marketData.avgSalary,
+            jobOpenings: marketData.jobOpenings,
+            topSkills,
             trends: marketData.trends || [],
             salaryData: marketData.salaryData || [],
+            certifications: marketData.certifications || [],
+            learningPath: marketData.learningPath || {},
+            companiesHiring: marketData.companiesHiring || [],
+            careerTimeline,
             matchedSkills: userSkillsList.map(skill => ({
                 id: skill.id,
                 name: skill.name,
@@ -113,19 +114,12 @@ const analyzeProfile = async (req, res) => {
             meta: marketData.meta
         };
 
-        // Save to local DB (non-blocking)
-        db.saveAnalysis(response).catch(err =>
-            console.error('[Analyze] DB Save Error:', err)
-        );
+        db.saveAnalysis(response).catch(err => console.error('[Analyze] DB Save Error:', err));
 
         res.json(response);
-
     } catch (error) {
         console.error('[Analyze] Error:', error);
-        res.status(500).json({
-            error: 'Internal Server Error',
-            details: error.message
-        });
+        res.status(500).json({ error: 'Internal Server Error', details: error.message });
     }
 };
 
